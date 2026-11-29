@@ -8,9 +8,9 @@
 
 # Tu código va aquí:
 
-for i in range(2, 21):
-    if i % 2 == 0:
-        print(i)
+for n_par in range(2, 21):
+    if n_par % 2 == 0:
+        print(n_par)
 
 """
 El bucle for toma la variable i en el rango de 2 al 20, escribimos 21 por que simpre cuenta desde 0 
