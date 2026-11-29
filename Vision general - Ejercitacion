@@ -1,0 +1,51 @@
+# GUÍA DE EJERCITACIÓN EN PYTHON
+
+## NIVEL INICIAL (Módulos 1 y 2 · Lecciones 1-9)
+
+| N° | Modalidad | Lección | Qué se trabaja |
+|----|-----------|---------|----------------|
+| 01 | Sintaxis básica y primer programa | 1, 2 | Instalación, REPL, "Hola mundo" |
+| 02 | Variables, tipos de datos y E/S | 2 | int, float, str, bool; print(), input() |
+| 03 | Operadores aritméticos, comparación, lógicos | 3 | +, -, *, /, //, %, **; ==, !=, <, >; and, or, not |
+| 04 | Condicionales: if/elif/else | 4 | Decisiones simples, encadenadas, anidadas |
+| 05 | Bucles: while y for | 5 | Repetición, range(), break, continue |
+| 06 | Listas y operaciones | 6 | Indexado, slicing, append, remove, sort |
+| 07 | Tuplas y strings avanzados | 7 | Tuplas, split, join, replace, f-strings |
+| 08 | Diccionarios | 8 | Pares clave-valor, keys/values/items |
+| 09 | Sets y comprensiones | 9 | Conjuntos, list/dict comprehensions |
+| 10 | Katas y micro-ejercicios | 1-9 | Problemas cortos y repetibles |
+| 11 | Depuración básica | 1-9 | Errores, tracebacks, print() para inspeccionar |
+
+---
+
+## NIVEL INTERMEDIO (Módulos 3 y 4 · Lecciones 10-15)
+
+| N° | Modalidad | Lección | Qué se trabaja |
+|----|-----------|---------|----------------|
+| 01 | Funciones: definición, parámetros y retorno | 10 | def, parámetros, return, docstrings |
+| 02 | Scope, *args, **kwargs y lambdas | 11 | Alcance, argumentos variables, lambda |
+| 03 | Programación funcional | 11 | map, filter, reduce, estilo declarativo |
+| 04 | Módulos y paquetes | 12 | import, librería estándar, pip |
+| 05 | Clases y objetos I | 13 | Clases, atributos, métodos, __init__ |
+| 06 | Herencia y polimorfismo | 14 | Herencia, super(), sobrescritura |
+| 07 | Métodos mágicos y propiedades | 15 | __str__, __repr__, @property |
+| 08 | Mini-proyectos guiados | 10-15 | Calculadora, ahorcado, gestor de tareas |
+| 09 | Expresiones regulares y validación | 11-12 | re, match, search, findall |
+| 10 | Programación en pareja y code review | 10-15 | Driver/observador, feedback |
+
+---
+
+## NIVEL AVANZADO (Módulo 5 · Lecciones 16-20)
+
+| N° | Modalidad | Lección | Qué se trabaja |
+|----|-----------|---------|----------------|
+| 01 | Manejo de errores y excepciones | 16 | try/except/finally, raise |
+| 02 | Archivos y datos | 17 | with, JSON, CSV |
+| 03 | Decoradores y generadores | 18 | @decorador, yield |
+| 04 | Programación asíncrona | 19 | async/await, asyncio |
+| 05 | Pruebas unitarias con pytest | 20 | pytest, fixtures, TDD |
+| 06 | Buenas prácticas y PEP 8 | 20 | Estilo, venv, requirements.txt |
+| 07 | Proyectos integradores | 20 | CLI, API, Tkinter |
+| 08 | Optimización y complejidad | 16-20 | Big-O, profiling |
+| 09 | Desafíos competitive | 16-20 | Codeforces, HackerRank |
+| 10 | Bases de datos con SQLite | 17, 20 | sqlite3, SQL |
