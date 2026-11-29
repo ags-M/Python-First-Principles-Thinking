@@ -5,7 +5,7 @@
 Welcome to my personal repository where I document my journey learning Python, from absolute beginner to building data analysis tools for healthcare. 🚀 
 
 ## 👨‍⚕️ About Me
-I am a Physician (UBA) with a Master's in Neonatology (UCV) and a Master's in Cognitive Psychology (UBA). I am currently expanding my skill set by learning Python to apply data analysis, automation, and cognitive modeling in the healthcare field.
+I am a Physician (UBA) with a Master's in Neonatology (UCV) and a Master's in Cognitive Psychology (UBA). I am currently expanding my skill set by learning Python to apply data analysis, automation, and cognitive modeling in the healthcare field.I am also jointly addressing programming development with Artificial Intelligence, that is, with Agents, within OpenCode.
 
 ## 🚀 What I'm Learning
 - **Fundamentals**: Variables, data types, operators, and control flow (`if/else`).
