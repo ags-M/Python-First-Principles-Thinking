@@ -13,8 +13,8 @@ for n_impar in range(1, 20):
         print(n_impar)
 
 """
-El bucle for toma la variable i en el rango de 1 al 51, escribimos 21 por que simpre cuenta desde 0 
-y entonces el valor es de n - 1, siendo 51 asi llega al 50. Se pratica el modulo o resto de 2 igual
+El bucle for toma la variable i en el rango de 1 al 19, escribimos 20 por que simpre cuenta desde 0 
+y entonces el valor es de n - 1, siendo 20 asi llega al 19. Se pratica el modulo o resto de 2 igual
 a cero, es decir los numeros pares son los que se imprimen, por ello print(i).
 
 
