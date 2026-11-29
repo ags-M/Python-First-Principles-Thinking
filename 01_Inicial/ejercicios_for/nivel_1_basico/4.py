@@ -8,6 +8,6 @@
 
 # Tu código va aquí:
 
-for i in range(1, 51):
-    if i % 5 == 0:
-     print(i)
+for n_mult_5 in range(5, 51):
+    if n_mult_5 % 5 == 0:
+     print(n_mult_5)
