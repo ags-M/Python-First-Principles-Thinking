@@ -22,7 +22,7 @@ ENUNCIADO: Calcular 5! = 5 x 4 x 3 x 2 x 1
 ================================================================================
 
 CÓDIGO (completar después de resolverlo):
-    factorial = 1
+    factorial = 1 
     for numero in range(1, 6):
         factorial *= numero
     print(f"5! = {factorial}")
@@ -59,14 +59,14 @@ CONCLUSIÓN: ¿Da lo mismo hacer de menor a mayor que de mayor a menor? SI
 print("-" * 50)
 #--------------------------------------------
 
-factorial = 1
+factorial = 1 #* TEBER CUIDADO ACA NUNCA PONER factorial = 5 siempre comienza de 1 y nunca de 0
 for numero in range(1,6):
     factorial *=numero
 print(f"5! = {factorial}") #!afuera del bucle
 #--------------------------------------------
 print("-" * 50)
 #--------------------------------------------
-factorial = 1
+factorial = 1 #* TEBER CUIDADO ACA NUNCA PONER factorial = 5 siempre comienza de 1 y nunca de 0
 for numero in range(1,6):
     factorial *=numero
     print(f"5! = {factorial}")#!adentro del bucle
