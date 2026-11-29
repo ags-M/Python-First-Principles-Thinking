@@ -9,14 +9,17 @@
 # Tu código va aquí:
 
 """
-🧩 Las 3 piezas que se necesitan
+🧩 Para realizar el ejercicio se ven las 3 piezas que se necesitan:
 
-1.- un acumulador----> variable que guarda la suma parcial ---> suma =0
-2.- Bucle for 
-3.- la variable suma interna que funciona en cada ciclo del bucle for ---> suma += numero
+"""
+#* 1.- un acumulador----> variable que guarda la suma parcial ---> suma =0
+#* 2.- Bucle for 
+#* 3.- la variable suma interna que funciona en cada ciclo del bucle for ---> suma += numero
 
+"""
 -------------------------------------------------------------------------------------------
-A tener en cuenta range(inicio, fin) NO incluye el fin, por que cuenta desde cero y entonces hace n - 1
+A tener en cuenta range(inicio, fin, paso) NO incluye el fin, por que cuenta desde cero y entonces hace n - 1
+de alli que se le suma al rango fin uno
 -------------------------------------------------------------------------------------------
 """
 #--------------------------------------------
