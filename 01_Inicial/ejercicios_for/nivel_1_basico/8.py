@@ -7,3 +7,10 @@
 # ============================================================
 
 # Tu código va aquí:
+
+for i in range(1, 8):
+    print(i)
+
+for i in range(1, 11):   # 11 porque el límite superior es exclusivo
+    print(i)
+   
