@@ -7,3 +7,6 @@
 # ============================================================
 
 # Tu código va aquí:
+
+for i in range(1, 5):
+    print(f"Los primeros numeros al cuadrado son: {i**2}")
