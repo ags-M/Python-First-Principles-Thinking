@@ -8,4 +8,6 @@
 
 frutas = ["manzana", "banana", "cereza"]
 
-# Tu código va aquí:
+for fruta in frutas: #! en el bucle for el iterador lo llamamos fruta, el ira recorriendo la lista [ ]
+    print(fruta) #* imprime una a una las frutas de la lista
+    
