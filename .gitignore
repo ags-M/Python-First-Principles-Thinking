@@ -1,16 +1,45 @@
+# ============================================
+# Python
+# ============================================
 __pycache__/
 *.pyc
-*.env
+*.pyo
+build/
+dist/
+*.egg-info/
+
+# ============================================
+# Cachés de herramientas
+# ============================================
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ============================================
+# Entornos virtuales
+# ============================================
 venv/
-# Ejercicios que no quiero publicar
+.venv/
+env/
+
+# ============================================
+# Variables de entorno (secretos)
+# ============================================
+.env
+*.env
+
+# ============================================
+# Carpetas que NO quiero publicar
+# ============================================
 katas/
 Store/
-
-# Entorno virtual
-.venv/
-
-# Carpeta en desorden, ignorada de momento
 modulo_1/
 
-# Preferencias personales de VS Code
+# ============================================
+# Editores y sistema
+# ============================================
 .vscode/
+.DS_Store
+# Backups automáticos de nano
+nano.*.save
+*.save
