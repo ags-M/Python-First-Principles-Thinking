@@ -7,5 +7,9 @@
 # ============================================================
 
 palabra = "extraordinario"
+contador = 0
 
-# Tu código va aquí:
+for letra in palabra:
+    if letra in "aeiou":
+        contador += 1
+print(f"la palabra {palabra} tiene {contador} vocales 🤖 pip ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐")
