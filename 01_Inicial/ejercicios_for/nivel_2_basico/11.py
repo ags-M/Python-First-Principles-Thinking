@@ -10,7 +10,10 @@ frutas = ["manzana", "banana", "cereza"] #? las listas van con CORCHETES
 
 for fruta in frutas: #! en el bucle for el iterador lo llamamos fruta, el ira recorriendo la lista [ ]
     print(fruta) #* imprime una a una las frutas de la lista
-
+    
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
 
 # ============================================================
 # ENUNCIADO:
@@ -23,7 +26,9 @@ for fruta in frutas:
     contador += 1
 print(contador) #* poner el print fuera del bucle, así da como resultado el valor unico de TRES, 
                 #* SI estuviera adentro del bucle for daria como resultado 1, 2, 3
-
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
 # ============================================================
 # ENUNCIADO:
 # Dada la lista ["manzana", "banana", "cereza"],solo imprime la fruta que comience con la letra C.
@@ -61,6 +66,9 @@ __________________________________________________________________________
 Imaginate que tenés una lista de signos o síntomas en una historia clínica
 
 """
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
 signos = ["taquicardia", "bradicardia", "cianosis", "hipotermia"]
 
 for signo in signos:
@@ -69,3 +77,6 @@ for signo in signos:
 
 #? Resultado en pantalla: Alerta: El signo empieza con B -> bradicardia.
 #! ¡Acabás de FILTRAR datos clínicos con un bucle y un if! 🏥
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
