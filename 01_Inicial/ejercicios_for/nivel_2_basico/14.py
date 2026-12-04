@@ -29,6 +29,22 @@ print("-" * 50)
 # ============================================================
 
 frutas = ["manzana", "banana", "cereza", "Ciruela", "caquis", "Castañas"]
+contador = 0
+for fruta in frutas:
+    if fruta.lower().startswith("c"):
+     print(f"Las frutas que comienzan por c: {fruta}")
+    contador += 1
+print(f"La cantidad de frutas de la lista es de {contador}")
+
+
+
+
+
+
+
+
+
+
 
 #--------------------------------------------
 print("-" * 50)
