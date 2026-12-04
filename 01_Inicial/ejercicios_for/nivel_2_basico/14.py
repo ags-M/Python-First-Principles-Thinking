@@ -30,13 +30,19 @@ print("-" * 50)
 
 frutas = ["manzana", "banana", "cereza", "Ciruela", "caquis", "Castañas"]
 contador = 0
+
 for fruta in frutas:
     if fruta.lower().startswith("c"):
-     print(f"Las frutas que comienzan por c: {fruta}")
-    contador += 1
-print(f"La cantidad de frutas de la lista es de {contador}")
+        # *Estas dos líneas están "adentro" del if (8 espacios)
+        print(f"Las frutas que comienzan por c: {fruta}")
+        contador += 1 
 
+#? Esta línea está "afuera" del for (0 espacios), se ejecuta al final
+print(f"La cantidad de frutas con 'c' es de: {contador}")
 
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
 
 
 
