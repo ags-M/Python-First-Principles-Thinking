@@ -61,6 +61,18 @@ for temp_neo in temperaturas:
 promedio = round(suma / conteo, 1) #! fuera del bucle for - PARA EVITAR ITERACION -
 print(f"El promedio de las {conteo} temperaturas es: {promedio}")
 
+"""
++--------------------------+--------------------------------+-----------------------------+
+| SITUACIÓN                | VECES QUE SE EJECUTA           | RESULTADO FINAL             |
+| promedio = suma / conteo | promedio = suma / conteo       |                             |
++--------------------------+--------------------------------+-----------------------------+
+| Tu código ORIGINAL       | 5 veces (una por cada RN)      | Correcto, pero INEFICIENTE. |
+| (dentro del for)         |                                | Recalcula 5 veces lo mismo. |
++--------------------------+--------------------------------+-----------------------------+
+| Tu código CORREGIDO      | 1 vez (al salir del for)       | Correcto y EFICIENTE.       |
+| (fuera del for)          |                                | Calcula una sola vez.       |
++--------------------------+--------------------------------+-----------------------------+
+"""
 #--------------------------------------------
 print("-" * 50)
 #--------------------------------------------
