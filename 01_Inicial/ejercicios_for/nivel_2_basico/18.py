@@ -198,7 +198,6 @@ print("-" * 50)
 Tu ejercicio era sin max() a propósito, para practicar el patrón; en producción usarías max(lista).
 """
 lista = [23, 45, 12, 67, 34, 89, 5]
-
 numero_mayor = max(lista)
 print(f"El mayor es: {numero_mayor}")
 #--------------------------------------------
