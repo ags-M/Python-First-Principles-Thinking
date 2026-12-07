@@ -203,3 +203,35 @@ print(f"El mayor es: {numero_mayor}")
 #--------------------------------------------
 print("-" * 50)
 #--------------------------------------------
+
+"""
+
+🎁 Bonus: max() con key (una llave)
+max() no solo sirve para números. También podés pedirle "el elemento más grande según un criterio":
+"""
+palabras = ["sol", "montaña", "rio", "extraordinario"]
+
+# La palabra más LARGA (no alfabéticamente)
+mas_larga = max(palabras, key=len)
+print(mas_larga)  # "extraordinario"
+"""
++----------------------------+------------------------------------------+
+| EXPRESIÓN                       | RESULTADO                           |
++----------------------------+------------------------------------------+
+| max([1, 5, 3])                  | 5                                   |
+| max(["sol","montaña"], key=len) | "montaña" (más letras)              |
+|                                                                       |
++----------------------------+------------------------------------------+
+
++---------------------+------------------------------------------+
+| FUNCIÓN             | QUÉ DEVUELVE                             |
++---------------------+------------------------------------------+
+| max(lista)          | UN elemento (el más grande)              |
+| min(lista)          | UN elemento (el más chico)               |
+| sorted(lista)       | UNA lista nueva ordenada, y              |
+|                     | conserva la anterior                     |
+| lista.sort()        | ordena la lista EN una nueva lista       |
+|                     | no conserva la lista anterior            |
++---------------------+------------------------------------------+
+
+"""
