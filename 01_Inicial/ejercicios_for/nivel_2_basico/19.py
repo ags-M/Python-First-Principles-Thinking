@@ -13,7 +13,7 @@ numeros = [-5, 3, -1, 0, 8, -10, 15, 4]
 descomposicion contar de la lista los numeros positivos es decir igual o mayor a cero
 reconocimiento de patrones con for itero numero a numeroy busco los numeros positivos y uso sort
 abstraccion solo ver los numeros positivos
-diseño de algoritmo bucle for, condicional se numero es positivo agregar a la lista
+diseño de algoritmo bucle for, condicional si el numero es positivo agregar a la lista vacia
 
 """
 #--------------------------------------------
