@@ -15,7 +15,7 @@
 # ----------------------------------------------------------------
 N = int(input("Ingresa un número: "))
 
-for i in range(1, N + 1):      # ← range(inicio, fin+1)
+for i in range(1, N + 1):      # ← range(inicio, fin+1) #!(star, stop, steep)
     print(i)                   # ← reemplazá por lo que quieras hacer
 
 
@@ -55,9 +55,3 @@ for i in range(1, 6):
     producto *= i              # ← factorial de 5
 print("El factorial de 5 es:", producto)
 
-
-# ============================================================
-# TU PRÁCTICA ACÁ 👇
-# ============================================================
-# Ejercicio: usá esta plantilla para imprimir la tabla del 7
-# (7x1, 7x2, ... 7x10)
