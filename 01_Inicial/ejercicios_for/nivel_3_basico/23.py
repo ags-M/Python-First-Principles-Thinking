@@ -88,7 +88,7 @@ for f in range(1, filas + 1):
 print("-" * 50)
 #-------------------------------------------- 
 
-#!Código resolviendolo de manera simple y con una solución mas limpia
+#!Código resuelto de manera simple y con una solución mas limpia
 
 filas = 5
 for f in range(1, filas + 1):
