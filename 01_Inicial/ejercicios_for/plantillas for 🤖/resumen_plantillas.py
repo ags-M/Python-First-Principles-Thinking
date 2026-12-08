@@ -8,24 +8,24 @@
 # ============================================================
 
 """
-╔══════════════════════════════════════════════════════════════════════════════╗
-║  PLANTILLA  │  ESTRUCTURA            │  CUÁNDO USARLA                 │  EJEMPLO TÍPICO              ║
-╠══════════════════════════════════════════════════════════════════════════════╣
-║  #1 Simple  │  for i in range(...)   │  Repetir N veces, contar,      │  Tabla de multiplicar,       ║
-║             │                        │  acumular                      │  factorial, suma 1 al 100    ║
-╠══════════════════════════════════════════════════════════════════════════════╣
-║  #2 Anidado │  for dentro de for     │  Patrones 2D, grillas,         │  Triángulos, rombo,          ║
-║             │                        │  tablas completas              │  tablas del 1 al 5           ║
-╠══════════════════════════════════════════════════════════════════════════════╣
-║  #3 Condición│ for + if/else          │  Filtrar, clasificar,          │  FizzBuzz, pares/impares,    ║
-║             │                        │  reemplazar                    │  positivos/negativos         ║
-╠══════════════════════════════════════════════════════════════════════════════╣
-║  #4 Colección│ for x in lista         │  Recorrer listas, strings,     │  Promedio, buscar mayor,     ║
-║             │                        │  tuplas                        │  mostrar frutas              ║
-╠══════════════════════════════════════════════════════════════════════════════╣
-║  #5 Break/  │  for + break o         │  Controlar el flujo,           │  Buscar elemento,            ║
-║  Continue   │  continue              │  salir antes, saltar           │  contraseñas, cajero         ║
-╚══════════════════════════════════════════════════════════════════════════════╝
+╔══════════════════════════════════════════════════════════==========================════════════════════╗
+║  PLANTILLA  │  ESTRUCTURA            │  CUÁNDO USARLA                 │  EJEMPLO TÍPICO                ║
+╠═══════════════════════════════════════════════════════════════════════════==========================═══╣
+║  #1 Simple  │  for i in range(...)   │  Repetir N veces, contar,      │  Tabla de multiplicar,         ║
+║             │                        │  acumular                      │  factorial, suma 1 al 100      ║
+╠═══════════════════════════════════════════════════════════════════════==========================═══════╣
+║  #2 Anidado │  for dentro de for     │  Patrones 2D, grillas,         │  Triángulos, rombo,            ║
+║             │                        │  tablas completas              │  tablas del 1 al 5             ║
+╠══════════════════════════════════════════════════════════════════════════==========================════╣
+║  #3 Condición│ for + if/else         │  Filtrar, clasificar,          │  FizzBuzz, pares/impares,      ║
+║             │                        │  reemplazar                    │  positivos/negativos           ║
+╠═════════════════════════════════════════════════════════════════════=═==========================═══════╣
+║  #4 Colección│ for x in lista        │  Recorrer listas, strings,     │  Promedio, buscar mayor,       ║
+║             │                        │  tuplas                        │  mostrar frutas                ║
+╠════════════════════════════════════════════════════════════════════===========================═════════╣
+║  #5 Break/  │  for + break o         │  Controlar el flujo,           │  Buscar elemento,              ║
+║  Continue   │  continue              │  salir antes, saltar           │  contraseñas, cajero           ║
+╚═════════════════════════════════════════════════════════════════════════==========================═════╝
 """
 
 # ============================================================
@@ -64,9 +64,9 @@
 # > Curso Python - Módulo 1 - Lección 5 | NOVA 🤖
 
 ## 🎯 Tabla de plantillas
-
-| Plantilla        | Estructura            | Cuándo usarla                          | Ejemplo típico                    
-|------------------|-----------------------|----------------------------------------|---------------------------------------
+"""
+| Plantilla        | Estructura          | Cuándo usarla                          | Ejemplo típico                    
+|------------------|---------------------|----------------------------------------|---------------------------------------
 | #1 Simple**    | `for i in range(...)` | Repetir N veces, contar, acumular      | Tabla de multiplicar, factorial    
 | #2 Anidado**   | `for` dentro de `for` | Patrones 2D, grillas, tablas completas | Triángulos, rombo, tablas 1 al 5 
 | #3 Condición** | `for` + `if/else`     | Filtrar, clasificar, reemplazar        | FizzBuzz, pares/impares 
@@ -74,7 +74,7 @@
 | #5 Break       |for`+`break`o`continue`| Controlar el flujo, salir antes, saltar| Buscar, contraseñas, cajero |
 #   /Continue**  
 
-"""
+
 ## 🏆 Reglas de oro
 
 1. Una plantilla **NUNCA** se ejecuta tal cual. Siempre hay que completarla.
