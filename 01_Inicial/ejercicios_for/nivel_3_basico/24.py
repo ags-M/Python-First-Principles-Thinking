@@ -6,4 +6,6 @@
 # Imprimir la tabla de multiplicar del 1 al 5 (tablas completas).
 # ============================================================
 
-# Tu código va aquí:
+for i in range(1, 5):
+  print(f" tabla de multiplicar del {i} x 5 es = {i * 5}")
+    
