@@ -64,13 +64,62 @@ Es una convención de Python (y de muchos lenguajes) que hace que:
 len(lista) == range(len(lista))tenga sentido.
 
 """
+for filas in range(1, 6): #! modo mas sencillo de resolver
+    print("*" * filas) 
+
 # ============================================================
 #  TRIÁNGULO INVERTIDO (de 5 a 1) | NOVA 🤖
 # ============================================================
 
 for filas in range(5, 0, -1):   # start=5, stop=0 (exclusivo), step=-1
-    print("*" * filas)
+    print("*" * filas) #! EJERCICIO resuelto de forma mas sencilla con un multiplicador en print !!!
+
+"""
+✅ TRACEO
++-------------------+------------------------------------------------------+
+| ITERACIÓN         | VALOR DE 'filas'                                     |
++-------------------+------------------------------------------------------+
+| 1                 | 5 → imprime "*****"                                  |
+| 2                 | 4 → imprime "****"                                   |
+| 3                 | 3 → imprime "***"                                    |
+| 4                 | 2 → imprime "**"                                     |
+| 5                 | 1 → imprime "*"                                      |
+| (fin)             | 0 → NO se incluye (stop es exclusivo). Fin del for.  |
++-------------------+------------------------------------------------------+
+"""
 
 #--------------------------------------------
 print("-" * 50)
 #--------------------------------------------   
+
+# ============================================================
+#  TRIÁNGULO INVERTIDO con ACUMULADOR | NOVA 🤖
+# ============================================================
+
+suma = "*" * 5                  # Acumulador arranca LLENO: "*****"
+
+for i in range(5):              # 5 iteraciones (0, 1, 2, 3, 4)
+    print(suma)                 # Imprimo el estado actual
+    suma = suma[:-1]            # Le quito el último carácter
+
+#! 📋 Explicación línea por línea
+"""
++----------------------------+----------------------------------------------------+
+| LÍNEA                      | QUÉ HACE                                           |
++----------------------------+----------------------------------------------------+
+| suma = "*" * 5             | Inicializa el acumulador con 5 asteriscos.         |
+|                            | Equivale a escribir suma = "*****".                |
+|                            | Es el "punto de partida lleno".                    |
++----------------------------+----------------------------------------------------+
+| for i in range(5):         | 5 iteraciones. La variable 'i' no se usa en el     |
+|                            | cuerpo, pero controla cuántas vueltas da el bucle. |
++----------------------------+----------------------------------------------------+
+|     print(suma)            | Imprime el acumulador ANTES de modificarlo.        |
+|                            | Por eso la primera línea tiene 5 asteriscos.       |
++----------------------------+----------------------------------------------------+
+|     suma = suma[:-1]       | SLICING: toma todo el string EXCEPTO el último     |
+|                            | carácter. Equivale a "quitar uno por la derecha".  |
+|                            | "*****"[:-1] → "****"                              |
+|                            | "****"[:-1]  → "***"   ...y así.                   |
++----------------------------+----------------------------------------------------+
+"""
