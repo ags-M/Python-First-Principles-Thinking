@@ -109,6 +109,36 @@ Ambas producen la misma salida, pero la Opción B es la forma pythonic
 (la que usan los programadores con experiencia).
 
 """
+"""
+TEORICO 
+
++---------------------------+----------------------------------------------------+
+| CONCEPTO                  | EXPLICACIÓN                                        |
++---------------------------+----------------------------------------------------+
+| Desempaquetado            | Opera sobre cualquier SECUENCIA o ITERABLE.        |
+|                           | No es exclusivo de tuplas.                         |
++---------------------------+----------------------------------------------------+
+| Secuencias en Python      | list, tuple, str, range, bytes... todas son        |
+|                           | secuencias. Todas se pueden desempaquetar.         |
++---------------------------+----------------------------------------------------+
+| Regla única               | Cantidad de variables = cantidad de elementos.     |
+|                           | El tipo de contenedor (lista/tupla) no importa.    |
+|                                                                                |
+| ejemplo de error ver que a, b = (1, 2, 3) NO TIENE LA MISMA CANTIDAD DE VARIABLES Y DE ELEMENTOS
+|     SALIDA   ValueError: too many values to unpack (expected 2)                |
++---------------------------+----------------------------------------------------+
+| COMPONENTE DEL ERROR      | SIGNIFICADO                                        |
++---------------------------+----------------------------------------------------+
+| ValueError                | Tipo de error: el VALOR no es el esperado.         |
+|                           | (No es un error de sintaxis ni de tipo).           |
++---------------------------+----------------------------------------------------+
+| too many values           | La secuencia tiene MÁS elementos de los que        |
+|                           | declaraste a la izquierda del =.                   |
++---------------------------+----------------------------------------------------+
+| (expected 2)              | Declaraste 2 variables (a, b) pero la tupla        |
+|                           | tiene 3 elementos.                                 |
++---------------------------+----------------------------------------------------+
+"""
 #--------------------------------------------
 print("-" * 50)
 #--------------------------------------------
