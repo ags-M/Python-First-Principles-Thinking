@@ -1,15 +1,11 @@
 # ============================================================
-#  EJERCICIO 29 - BUCLE FOR | NOVA 🤖
+#  EJERCICIO 30 - BUCLE FOR | NOVA 🤖
 #  Nivel: 🟠 BUCLES ANIDADOS Y PATRONES
 # ============================================================
 # ENUNCIADO:
-# Dada una lista de listas (matriz 3x3), imprimir todos sus elementos.
+# Generar todas las combinaciones de 3 letras usando "a", "b" y "c".
 # ============================================================
 
-matriz = [
-    [1, 2, 3],
-    [4, 5, 6],
-    [7, 8, 9]
-]
+letras = ["a", "b", "c"]
 
 # Tu código va aquí:

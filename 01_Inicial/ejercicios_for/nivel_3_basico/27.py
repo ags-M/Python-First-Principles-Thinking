@@ -1,9 +1,9 @@
 # ============================================================
-#  EJERCICIO 27 - BUCLE FOR | NOVA 🤖
+#  EJERCICIO 28 - BUCLE FOR | NOVA 🤖
 #  Nivel: 🟠 BUCLES ANIDADOS Y PATRONES
 # ============================================================
 # ENUNCIADO:
-# Imprimir un rombo de asteriscos de 9 filas.
+# Imprimir los números primos del 1 al 50.
 # ============================================================
 
 # Tu código va aquí:
