@@ -72,7 +72,13 @@ for tabla in range(1, 6):                  # ← bucle externo: qué tabla
         print(f"{tabla} x {i} = {tabla * i}")
 
 
-# ============================================================
-# TU PRÁCTICA ACÁ 👇
-# ============================================================
-# Ejercicio: usá esta plantilla para dibujar un rombo de 9 filas
+"""
+┌──────────────────────────────────────────────────────┐
+│ Bucles anidados = MULTIPLICACIÓN                     │
+│                                                      │
+│ Externo: N vueltas                                   │
+│ Interno: M vueltas POR CADA vuelta del externo       │
+│ Total: N X M                                         │
+└──────────────────────────────────────────────────────┘
+
+"""
