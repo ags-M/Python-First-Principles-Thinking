@@ -11,5 +11,4 @@ matriz = [
     [4, 5, 6],
     [7, 8, 9]
 ]
-
-# Tu código va aquí:
+print(matriz)
