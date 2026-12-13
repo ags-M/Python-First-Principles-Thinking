@@ -12,9 +12,9 @@ los programas se vuelven gigantes. Si usáramos solo esos 3 pilares sin organiza
 el código sería un caos ilegible. Por eso, a esos 3 pilares base les agregamos 
 capas de organización para manejar la complejidad mediante abstracción y modularidad.
 
-# ==============================================================================
+# ===========================
 # NIVELES DE LA PROGRAMACIÓN
-# ==============================================================================
+# ===========================
 | Nivel    | Concepto    | Para qué sirve            | Descripción Teórica               |
 |----------|-------------|---------------------------|-----------------------------------|
 | Básico   | 3 Pilares   | Lógica paso a paso        | Flujo de control secuencial       |
@@ -38,8 +38,7 @@ ________________________________________________________________________________
 _____________________________________________________________________________________________________________
 
 Regla de oro: la tabla de estado va ANTES del código. El código solo la traduce.
-"""
-"""
+
 _____________________________________________________________________________________________________________
 | CAPA       | PREGUNTA           | QUÉ ES                          | EJEMPLO TEÓRICO / SINTAXIS          |
 |------------|--------------------|---------------------------------|-------------------------------------|
@@ -50,4 +49,4 @@ ________________________________________________________________________________
 | Repetición | ¿Hasta cuándo?     | while / for                     | while frase != "fin":               |
 | Traceo     | ¿Cómo lo verifico? | Tabla de estado en papel        | una fila por iteración              |
 _____________________________________________________________________________________________________________
-"""
+
