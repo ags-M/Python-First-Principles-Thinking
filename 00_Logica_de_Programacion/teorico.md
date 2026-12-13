@@ -1,14 +1,14 @@
 
 ## 🐍 LOGICA DE LA PROGRAMACION (TEÓRICA):
 
-1. INTRODUCCIÓN
+1. 📂  INTRODUCCIÓN
 ------------------------------------------------------------------------------
 La lógica de programación es la disciplina que enseña a pensar de forma ordenada para resolver problemas mediante instrucciones que una computadora puede ejecutar. No se trata de aprender un lenguaje específico (Python, JavaScript, C), sino de aprender a estructurar el pensamiento antes de escribir una sola línea de código.
 
 Todo programa, sin importar su complejidad, se construye sobre una base matemática sólida demostrada por el Teorema de Böhm-Jacopini (1966), que establece que cualquier algoritmo puede expresarse usando únicamente tres estructuras de control: Secuencia, Selección y Repetición.
 
 
-2. LOS TRES PILARES FUNDAMENTALES
+2. 📂 LOS TRES PILARES FUNDAMENTALES
 ------------------------------------------------------------------------------
 Estos tres pilares son el alfabeto con el que se escribe cualquier programa.
 
@@ -28,7 +28,7 @@ Estos tres pilares son el alfabeto con el que se escribe cualquier programa.
 Estas tres estructuras son suficientes para resolver cualquier problema computable. Son universales y están presentes en todos los lenguajes.
 
 
-3. POR QUÉ LOS PILARES NO BASTAN SOLOS?
+3. 📂  POR QUÉ LOS PILARES NO BASTAN SOLOS?
 ------------------------------------------------------------------------------
 Aunque los tres pilares son teóricamente suficientes, en la práctica los
 programas crecen rápidamente en tamaño y complejidad. Si escribiéramos todo
@@ -56,7 +56,7 @@ Estas capas no reemplazan los pilares: los utilizan internamente para
 construir sistemas más grandes y comprensibles.
 
 
-4. METODOLOGÍA DE RESOLUCIÓN DE PROBLEMAS
+4. 📂  METODOLOGÍA DE RESOLUCIÓN DE PROBLEMAS
 ------------------------------------------------------------------------------
 Escribir código es el último paso, no el primero. El orden correcto es:
 
@@ -82,7 +82,7 @@ Escribir código es el último paso, no el primero. El orden correcto es:
     original.
 
 
-5. LAS SEIS CAPAS DEL PENSAMIENTO COMPUTACIONAL
+5.📂  LAS SEIS CAPAS DEL PENSAMIENTO COMPUTACIONAL
 ------------------------------------------------------------------------------
 Todo programa puede analizarse identificando estas seis capas:
 
@@ -94,7 +94,7 @@ Todo programa puede analizarse identificando estas seis capas:
   6. Traceo:      ¿Cómo verifico que funciona? (tabla de estado)
 
 
-6. CONCLUSIÓN
+6. 📂 CONCLUSIÓN
 ------------------------------------------------------------------------------
 La lógica de programación no es memorizar sintaxis: es aprender a descomponer
 problemas complejos en pasos simples, tomar decisiones basadas en condiciones
@@ -107,24 +107,6 @@ Programar bien es pensar bien. El código es solo la consecuencia visible de
 un proceso mental ordenado.
 
 ==============================================================================
-"""
-
-
-
-
-
-
-
-Existe un principio matemático llamado el Teorema de la Programación Estructurada 
-(Böhm-Jacopini), que demuestra que cualquier programa o algoritmo, por complejo 
-que sea, puede construirse usando únicamente esos 3 pilares: Secuencia, Selección 
-y Repetición.
-
-El matiz importante (Nivel Experto):
-Aunque con solo esos 3 pilares podés resolver cualquier problema, en la vida real 
-los programas se vuelven gigantes. Si usáramos solo esos 3 pilares sin organización, 
-el código sería un caos ilegible. Por eso, a esos 3 pilares base les agregamos 
-capas de organización para manejar la complejidad mediante abstracción y modularidad.
 
 # ===========================
 # 📂 NIVELES DE LA PROGRAMACIÓN
