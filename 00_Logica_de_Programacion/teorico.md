@@ -148,10 +148,11 @@ ________________________________________________________________________________
 ________________________________________________________________________________________________________________________
 
 # 🔴  INFORME: 
-🧮 LÓGICA DE PROGRAMACIÓN VS. 📶 INTELIGENCIA ARTIFICIAL
+
+** 🧮 LÓGICA DE PROGRAMACIÓN VS. 📶 INTELIGENCIA ARTIFICIAL
 
 
-📂 Tema: Convergencia y diferencias de paradigmas
+- 📂 Tema: Convergencia y diferencias de paradigmas
 
 
 # 📦 1. EL CAMBIO DE PARADIGMA (La ecuación fundamental)
