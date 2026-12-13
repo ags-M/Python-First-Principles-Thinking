@@ -105,8 +105,7 @@ esa base a sistemas del mundo real.
 
 Programar bien es pensar bien. El código es solo la consecuencia visible de
 un proceso mental ordenado.
-
-==============================================================================
+_______________________________________________________________________________________________________________________
 
 # ===========================
 # 📂 NIVELES DE LA PROGRAMACIÓN
