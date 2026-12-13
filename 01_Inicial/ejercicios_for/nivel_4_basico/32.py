@@ -10,3 +10,8 @@ numeros = [4, 7, 2, 9, 15, 23, 8, 42, 5]
 buscar = 23
 
 # Tu código va aquí:
+for i in numeros:
+    if i == 23:
+        break
+    print(i, end=" -")
+print()
