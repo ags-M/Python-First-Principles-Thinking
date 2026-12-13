@@ -194,7 +194,7 @@ La lógica estructurada sigue siendo obligatoria en IA para las siguientes tarea
 
 
 # 4. LA ABSTRACCIÓN Y LA IA
-------------------------------------------------------------------------------
+
 Las capas de organización (Funciones, Estructuras de Datos, Manejo de Errores) 
 son aún más críticas en IA que en programación tradicional, debido a la 
 complejidad de los pipelines de datos. 
