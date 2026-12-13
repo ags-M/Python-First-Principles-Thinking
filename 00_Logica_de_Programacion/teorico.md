@@ -219,6 +219,14 @@ estructuras de datos, es imposible escribir el código que carga, prepara,
 entrena y despliega un modelo de IA. La IA no reemplaza la lógica; la eleva 
 a un nivel de abstracción superior.
 
+<img width="771" height="560" alt="vegito_fusion_nombres" src="https://github.com/user-attachments/assets/72922d9c-feee-46c2-a5df-2ac6b6b8236d" />
+
+
+
+
+
+
+
 
 
 
