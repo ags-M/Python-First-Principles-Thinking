@@ -3,7 +3,7 @@
 
 ** 1. 📂  INTRODUCCIÓN **
 ------------------------------------------------------------------------------
-La lógica de programación es la disciplina que enseña a pensar de forma ordenada para resolver problemas mediante instrucciones que una computadora puede ejecutar. No se trata de aprender un lenguaje específico (Python, JavaScript, C), sino de aprender a estructurar el pensamiento antes de escribir una sola línea de código.
+La lógica de programación es la disciplina que enseña a pensar de forma ordenada para resolver problemas mediante instrucciones que una computadora puede ejecutar. No se trata de aprender un lenguaje específico (Python, JavaScript, C++), sino de aprender a estructurar el pensamiento antes de escribir una sola línea de código.
 
 Todo programa, sin importar su complejidad, se construye sobre una base matemática sólida demostrada por el Teorema de Böhm-Jacopini (1966), que establece que cualquier algoritmo puede expresarse usando únicamente tres estructuras de control: Secuencia, Selección y Repetición.
 
