@@ -151,10 +151,10 @@ ________________________________________________________________________________
 🧮 LÓGICA DE PROGRAMACIÓN VS. 📶 INTELIGENCIA ARTIFICIAL
 
 📂 Tema: Convergencia y diferencias de paradigmas
-_______________________________________________________________________________________________________________________
+
 
 📦 1. EL CAMBIO DE PARADIGMA (La ecuación fundamental)
-------------------------------------------------------------------------------
+
 En la Programación Tradicional, el humano escribe la lógica explícita.
   [ DATOS ] + [ REGLAS (Lógica de Programación) ] = [ RESPUESTAS ]
 
