@@ -5,7 +5,9 @@
 # ENUNCIADO:
 # Buscar un número en una lista y detenerse cuando se encuentre (usar break).
 # ============================================================
-
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
 numeros = [4, 7, 2, 9, 15, 23, 8, 42, 5]
 buscar = 23
 
@@ -13,5 +15,9 @@ buscar = 23
 for i in numeros:
     if i == 23:
         break
-    print(i, end=" -")
-print()
+    print(i, end=" - ")
+
+print("Encontre el numero 23 y detuve el conteo de la lista")
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
