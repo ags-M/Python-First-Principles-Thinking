@@ -147,11 +147,11 @@ ________________________________________________________________________________
 _____________________________________________________________________________________________________________
 ________________________________________________________________________________________________________________________
 
-# INFORME: LÓGICA DE PROGRAMACIÓN VS. INTELIGENCIA ARTIFICIAL
+# 🔴  INFORME: LÓGICA DE PROGRAMACIÓN VS. INTELIGENCIA ARTIFICIAL
 📂 Tema: Convergencia y diferencias de paradigmas
 ==============================================================================
 
-1. EL CAMBIO DE PARADIGMA (La ecuación fundamental)
+📦 1. EL CAMBIO DE PARADIGMA (La ecuación fundamental)
 ------------------------------------------------------------------------------
 En la Programación Tradicional, el humano escribe la lógica explícita.
   [ DATOS ] + [ REGLAS (Lógica de Programación) ] = [ RESPUESTAS ]
@@ -163,7 +163,7 @@ La lógica de programación no se elimina; se utiliza para construir el "andamia
 que alimenta, entrena y evalúa ese modelo.
 
 
-2. COMPARACIÓN TEÓRICA DE PARADIGMAS
+📦 2. COMPARACIÓN TEÓRICA DE PARADIGMAS
    PROGRAMACIÓN TRADICIONAL VS. INTELIGENCIA ARTIFICIAL
 
 | Dimensión         | Programación Tradicional                              | Inteligencia Artificial (ML)                              |
@@ -174,7 +174,8 @@ que alimenta, entrena y evalúa ese modelo.
 | Complejidad       | Difícil de escalar a problemas con variables ocultas. | Escala bien con grandes volúmenes de datos y variables.   |
 | Dependencia       | Depende 100% de la lógica escrita por el programador. | Depende de la calidad, cantidad y representatividad datos.|
 
-3. LOS 3 PILARES EN EL CONTEXTO DE LA IA
+📦 3. LOS 3 PILARES EN EL CONTEXTO DE LA IA: 
+
 La lógica estructurada sigue siendo obligatoria en IA para las siguientes tareas:
 
   • SECUENCIA (Pipeline de Datos):
@@ -193,7 +194,7 @@ La lógica estructurada sigue siendo obligatoria en IA para las siguientes tarea
     modelo iterativamente hasta minimizar el error.
 
 
-4. LA ABSTRACCIÓN Y LA IA
+📦 4. LA ABSTRACCIÓN Y LA IA
 
 Las capas de organización (Funciones, Estructuras de Datos, Manejo de Errores) 
 son aún más críticas en IA que en programación tradicional, debido a la 
@@ -205,9 +206,9 @@ Un modelo de IA no es "magia"; es un programa tradicional que:
 3. Usa manejo de errores para evitar que el entrenamiento colapse por datos corruptos.
 
 
-5. CONCLUSIÓN
+📦 5. CONCLUSIÓN
 
-Aprender lógica de programación tradicional es el prerrequisito absoluto para 
+⚠️ Aprender lógica de programación tradicional es el prerrequisito absoluto para 
 hacer Inteligencia Artificial. Sin dominar secuencias, condiciones, bucles y 
 estructuras de datos, es imposible escribir el código que carga, prepara, 
 entrena y despliega un modelo de IA. La IA no reemplaza la lógica; la eleva 
