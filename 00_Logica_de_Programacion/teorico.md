@@ -148,10 +148,7 @@ ________________________________________________________________________________
 ________________________________________________________________________________________________________________________
 
 ## INFORME: LÓGICA DE PROGRAMACIÓN VS. INTELIGENCIA ARTIFICIAL
-==============================================================================
-Autor: Alejandro Sabatini
-Fecha: 14 de diciembre de 2026
-Tema: Convergencia y diferencias de paradigmas
+** 📂 Tema: Convergencia y diferencias de paradigmas**
 ==============================================================================
 
 1. EL CAMBIO DE PARADIGMA (La ecuación fundamental)
