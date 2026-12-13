@@ -1,5 +1,5 @@
 
-## 🐍 LOGICA DE LA PROGRAMACION (TEÓRICA):
+## 🐍 LOGICA DE LA PROGRAMACION (TEORÍA):
 
 1. 📂  INTRODUCCIÓN
 ------------------------------------------------------------------------------
