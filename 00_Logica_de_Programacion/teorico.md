@@ -13,7 +13,7 @@ el código sería un caos ilegible. Por eso, a esos 3 pilares base les agregamos
 capas de organización para manejar la complejidad mediante abstracción y modularidad.
 
 # ===========================
-# NIVELES DE LA PROGRAMACIÓN
+# 📂 NIVELES DE LA PROGRAMACIÓN
 # ===========================
 | Nivel    | Concepto    | Para qué sirve            | Descripción Teórica               |
 |----------|-------------|---------------------------|-----------------------------------|
