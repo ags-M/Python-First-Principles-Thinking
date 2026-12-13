@@ -1,5 +1,3 @@
-
-
 ** LOGICA DE LA PROGRAMACION (TEORICA):**
 
 Existe un principio matemático llamado el Teorema de la Programación Estructurada 
