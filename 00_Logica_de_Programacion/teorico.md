@@ -121,9 +121,10 @@ Concepto clave:
 Los 3 pilares constituyen la base sintáctica y lógica fundamental. Para construir 
 sistemas complejos, es indispensable aplicar abstracción, organizando el código en 
 módulos (Funciones) y modelando la información (Estructuras de Datos).
-"""
-"""
-TABLA_PILARES =  logica de programacion:
+
+
+
+# 📂 TABLA_PILARES =  logica de programacion:
 _____________________________________________________________________________________________________________
 | # | PILAR       | PREGUNTA           | EN PYTHON                | DEFINICIÓN TEÓRICA                      |
 |---|-------------|--------------------|--------------------------|-----------------------------------------|
@@ -132,7 +133,7 @@ ________________________________________________________________________________
 | 3 | Repeticion  |  ¿Hasta cuándo?    | while (después, for)     | Iteración mientras se cumpla condición. |
 _____________________________________________________________________________________________________________
 
-Regla de oro: la tabla de estado va ANTES del código. El código solo la traduce.
+📂 Regla de oro: la tabla de estado va ANTES del código. El código solo la traduce.
 
 _____________________________________________________________________________________________________________
 | CAPA       | PREGUNTA           | QUÉ ES                          | EJEMPLO TEÓRICO / SINTAXIS          |
