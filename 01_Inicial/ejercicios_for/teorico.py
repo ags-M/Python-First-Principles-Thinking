@@ -13,12 +13,12 @@ Por eso, a esos 3 pilares base les agregamos capas de organización para manejar
 # ==============================================================================
 # NIVELES DE LA PROGRAMACIÓN (Ancho optimizado para VSCode ~80 caracteres)
 # ==============================================================================
-# | Nivel    | Concepto    | Para qué sirve            | Analogía del Mate 🧉        |
+# | Nivel    | Concepto    | Para qué sirve            | Analogía con tomar Mate 🧉  |
 # |----------|-------------|---------------------------|-----------------------------|
 # | Básico   | 3 Pilares   | Lógica paso a paso        | Calentar, evaluar, servir   |
 # | Medio    | Funciones   | Agrupar bloques de código | Receta escrita, no repetir  |
-# | Medio    | Estructuras | Organizar muchos datos    | Bandeja para 5 mates juntos |
-# | Avanzado | Errores     | Prever fallos sin colapsar| Trapo a mano si se derrama  |
+# | Medio    | Estructuras | Organizar muchos datos    | Bandeja agrupar mates todos juntos |
+# | Avanzado | Errores     | Prever fallos sin colapsar| Si se derrama limpieza a mano|
 # ==============================================================================
 
 💡 Analogía clara:
