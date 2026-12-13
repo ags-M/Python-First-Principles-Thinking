@@ -165,13 +165,25 @@ que alimenta, entrena y evalúa ese modelo.
 
 2. COMPARACIÓN TEÓRICA DE PARADIGMAS
    PROGRAMACIÓN TRADICIONAL VS. INTELIGENCIA ARTIFICIAL
-| Dimensión | Programación Tradicional | Inteligencia Artificial (ML) |
-| :--- | :--- | :--- |
-| **Objetivo** | Automatizar tareas con reglas fijas y explícitas. | Encontrar patrones en datos complejos y no lineales. |
-| **Rol del Humano** | Escribe la lógica de decisión explícita paso a paso. | Diseña la arquitectura, el flujo de datos y valida el modelo. |
-| **Manejo de datos** | Determinista (mismos datos = mismo resultado exacto). | Probabilístico (predicciones con cierto margen de error). |
-| **Complejidad** | Difícil de escalar a problemas con muchas variables ocultas. | Escala bien con grandes volúmenes de datos y variables. |
-| **Dependencia** | Depende 100% de la lógica escrita por el programador. | Depende de la calidad, cantidad y representatividad de los datos. |
+
+| Dimensión         | Programación Tradicional                              | Inteligencia Artificial (ML)                              |
+|-------------------|-------------------------------------------------------|-----------------------------------------------------------|
+| Objetivo          | Automatizar tareas con reglas fijas y explícitas.     | Encontrar patrones en datos complejos y no lineales.      |
+| Rol del Humano    | Escribe la lógica de decisión explícita paso a paso.  | Diseña la arquitectura, el flujo de datos y valida modelo.|
+| Manejo de datos   | Determinista (mismos datos = mismo resultado exacto). | Probabilístico (predicciones con cierto margen de error). |
+| Complejidad       | Difícil de escalar a problemas con variables ocultas. | Escala bien con grandes volúmenes de datos y variables.   |
+| Dependencia       | Depende 100% de la lógica escrita por el programador. | Depende de la calidad, cantidad y representatividad datos.|
+
+
+
+
+
+
+
+
+
+
+
 4. LOS 3 PILARES EN EL CONTEXTO DE LA IA
 ------------------------------------------------------------------------------
 La lógica estructurada sigue siendo obligatoria en IA para las siguientes tareas:
