@@ -8,7 +8,7 @@ La lógica de programación es la disciplina que enseña a pensar de forma orden
 Todo programa, sin importar su complejidad, se construye sobre una base matemática sólida demostrada por el Teorema de Böhm-Jacopini (1966), que establece que cualquier algoritmo puede expresarse usando únicamente tres estructuras de control: Secuencia, Selección y Repetición.
 
 
-2. 📂 LOS TRES PILARES FUNDAMENTALES
+** 2. 📂 LOS TRES PILARES FUNDAMENTALES **
 ------------------------------------------------------------------------------
 Estos tres pilares son el alfabeto con el que se escribe cualquier programa.
 
