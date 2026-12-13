@@ -165,22 +165,13 @@ que alimenta, entrena y evalúa ese modelo.
 
 2. COMPARACIÓN TEÓRICA DE PARADIGMAS
    PROGRAMACIÓN TRADICIONAL VS. INTELIGENCIA ARTIFICIAL
-"""  
-+-------------------+----------------------------------+-----------------------------------+
-| DIMENSIÓN         | PROGRAMACIÓN TRADICIONAL         | INTELIGENCIA ARTIFICIAL (ML)      |
-+-------------------+----------------------------------+-----------------------------------+
-| Objetivo          | Automatizar tareas con reglas    | Encontrar patrones en datos       |
-|                   | fijas y explícitas.              | complejos y no lineales.          |
-| Rol del Humano    | Escribe la lógica de decisión    | Diseña la arquitectura, el flujo  |
-|                   | explícita paso a paso.           | de datos y valida el modelo.      |
-| Manejo de datos   | Determinista (mismos datos =     | Probabilístico (predicciones con  |
-|                   | mismo resultado exacto).         | cierto margen de error).          |
-| Complejidad       | Difícil de escalar a problemas   | Escala bien con grandes volúmenes |
-|                   | con muchas variables ocultas.    | de datos y variables.             |
-| Dependencia       | Depende 100% de la lógica        | Depende de la calidad, cantidad   |
-|                   | escrita por el programador.      | y representatividad de los datos. |
-+-------------------+----------------------------------+-----------------------------------+
-"""
+| Dimensión | Programación Tradicional | Inteligencia Artificial (ML) |
+| :--- | :--- | :--- |
+| **Objetivo** | Automatizar tareas con reglas fijas y explícitas. | Encontrar patrones en datos complejos y no lineales. |
+| **Rol del Humano** | Escribe la lógica de decisión explícita paso a paso. | Diseña la arquitectura, el flujo de datos y valida el modelo. |
+| **Manejo de datos** | Determinista (mismos datos = mismo resultado exacto). | Probabilístico (predicciones con cierto margen de error). |
+| **Complejidad** | Difícil de escalar a problemas con muchas variables ocultas. | Escala bien con grandes volúmenes de datos y variables. |
+| **Dependencia** | Depende 100% de la lógica escrita por el programador. | Depende de la calidad, cantidad y representatividad de los datos. |
 4. LOS 3 PILARES EN EL CONTEXTO DE LA IA
 ------------------------------------------------------------------------------
 La lógica estructurada sigue siendo obligatoria en IA para las siguientes tareas:
