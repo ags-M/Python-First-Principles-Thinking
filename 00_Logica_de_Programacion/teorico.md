@@ -1,7 +1,7 @@
 
 ## 🐍 LOGICA DE LA PROGRAMACION (TEÓRICA):
 
-1. 📂  INTRODUCCIÓN
+** 1. 📂  INTRODUCCIÓN **
 ------------------------------------------------------------------------------
 La lógica de programación es la disciplina que enseña a pensar de forma ordenada para resolver problemas mediante instrucciones que una computadora puede ejecutar. No se trata de aprender un lenguaje específico (Python, JavaScript, C), sino de aprender a estructurar el pensamiento antes de escribir una sola línea de código.
 
