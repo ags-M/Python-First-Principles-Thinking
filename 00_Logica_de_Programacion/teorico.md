@@ -1,5 +1,5 @@
 
-## 🐍 LOGICA DE LA PROGRAMACION (TEORICA):
+## 🐍 LOGICA DE LA PROGRAMACION (TEÓRICA):
 
 Existe un principio matemático llamado el Teorema de la Programación Estructurada 
 (Böhm-Jacopini), que demuestra que cualquier programa o algoritmo, por complejo 
