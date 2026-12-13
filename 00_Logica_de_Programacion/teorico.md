@@ -80,10 +80,10 @@ Escribir código es el último paso, no el primero. El orden correcto es:
   Paso 5 - Verificar y depurar:
     Ejecutar el código y comparar los resultados con la tabla de estado
     original.
-
+______________________________________________________________________________________________________________________
 
 5.📂  LAS SEIS CAPAS DEL PENSAMIENTO COMPUTACIONAL
-------------------------------------------------------------------------------
+
 Todo programa puede analizarse identificando estas seis capas:
 
   1. Datos:       ¿Qué información manejo? (variables y tipos)
@@ -92,10 +92,10 @@ Todo programa puede analizarse identificando estas seis capas:
   4. Selección:   ¿Qué camino elijo? (if / elif / else)
   5. Repetición:  ¿Cuántas veces itero? (while / for)
   6. Traceo:      ¿Cómo verifico que funciona? (tabla de estado)
-
+_______________________________________________________________________________________________________________________
 
 6. 📂 CONCLUSIÓN
-------------------------------------------------------------------------------
+
 La lógica de programación no es memorizar sintaxis: es aprender a descomponer
 problemas complejos en pasos simples, tomar decisiones basadas en condiciones
 y repetir procesos hasta alcanzar un resultado. Los tres pilares (Secuencia,
