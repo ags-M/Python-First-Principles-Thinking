@@ -9,9 +9,9 @@
 letras = ["a", "b", "c"]
 
 """
-a bucle externo for es recorrido por el bucle interno for iterando da las combinaciones bc cb aa
-b bucle externo for es recorrido por el bucle interno for iterando da las combinaciones ba bc bb
-c bucle externo for es recorrido por el bucle interno for iterando da las combinaciones ca cb cc
+a bucle externo for es recorrido por el bucle interno for iterando 3 veces da las combinaciones bc cb aa
+b bucle externo for es recorrido por el bucle interno for iterando 3 veces da las combinaciones ba bc bb
+c bucle externo for es recorrido por el bucle interno for iterando 3 veces da las combinaciones ca cb cc
 
 combinaciones 3 x 3 = 9
 
