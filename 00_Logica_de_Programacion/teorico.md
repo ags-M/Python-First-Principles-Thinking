@@ -28,7 +28,7 @@ Estos tres pilares son el alfabeto con el que se escribe cualquier programa.
 Estas tres estructuras son suficientes para resolver cualquier problema computable. Son universales y están presentes en todos los lenguajes.
 
 
-3. 📂  POR QUÉ LOS PILARES NO BASTAN SOLOS?
+** 3. 📂  POR QUÉ LOS PILARES NO BASTAN SOLOS ? **
 ------------------------------------------------------------------------------
 Aunque los tres pilares son teóricamente suficientes, en la práctica los
 programas crecen rápidamente en tamaño y complejidad. Si escribiéramos todo
@@ -56,7 +56,7 @@ Estas capas no reemplazan los pilares: los utilizan internamente para
 construir sistemas más grandes y comprensibles.
 
 
-4. 📂  METODOLOGÍA DE RESOLUCIÓN DE PROBLEMAS
+** 4. 📂  METODOLOGÍA DE RESOLUCIÓN DE PROBLEMAS **
 ------------------------------------------------------------------------------
 Escribir código es el último paso, no el primero. El orden correcto es:
 
@@ -82,7 +82,7 @@ Escribir código es el último paso, no el primero. El orden correcto es:
     original.
 
 
-5.📂  LAS SEIS CAPAS DEL PENSAMIENTO COMPUTACIONAL
+** 5.📂  LAS SEIS CAPAS DEL PENSAMIENTO COMPUTACIONAL **
 ------------------------------------------------------------------------------
 Todo programa puede analizarse identificando estas seis capas:
 
@@ -94,7 +94,7 @@ Todo programa puede analizarse identificando estas seis capas:
   6. Traceo:      ¿Cómo verifico que funciona? (tabla de estado)
 
 
-6. 📂 CONCLUSIÓN
+** 6. 📂 CONCLUSIÓN **
 ------------------------------------------------------------------------------
 La lógica de programación no es memorizar sintaxis: es aprender a descomponer
 problemas complejos en pasos simples, tomar decisiones basadas en condiciones
