@@ -165,6 +165,7 @@ que alimenta, entrena y evalúa ese modelo.
 
 2. COMPARACIÓN TEÓRICA DE PARADIGMAS
    PROGRAMACIÓN TRADICIONAL VS. INTELIGENCIA ARTIFICIAL
+"""  
 +-------------------+----------------------------------+-----------------------------------+
 | DIMENSIÓN         | PROGRAMACIÓN TRADICIONAL         | INTELIGENCIA ARTIFICIAL (ML)      |
 +-------------------+----------------------------------+-----------------------------------+
@@ -179,8 +180,8 @@ que alimenta, entrena y evalúa ese modelo.
 | Dependencia       | Depende 100% de la lógica        | Depende de la calidad, cantidad   |
 |                   | escrita por el programador.      | y representatividad de los datos. |
 +-------------------+----------------------------------+-----------------------------------+
-
-3. LOS 3 PILARES EN EL CONTEXTO DE LA IA
+"""
+4. LOS 3 PILARES EN EL CONTEXTO DE LA IA
 ------------------------------------------------------------------------------
 La lógica estructurada sigue siendo obligatoria en IA para las siguientes tareas:
 
