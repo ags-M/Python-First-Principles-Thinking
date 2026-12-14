@@ -17,7 +17,7 @@ for i in range(10):
     n = int(input(f"Ingresá el número: "))
     numeros.append(n)
 
-print("\nLista original:", numeros)
+print(f"\nLista original: {numeros}")
 
 
 # --- PASO 2: Ordenar de MAYOR a MENOR ---
@@ -26,6 +26,6 @@ ordenada = []                        # lista vacía donde vamos a guardar los or
 for i in range(10):                  # repetimos 10 veces
     mayor = max(numeros)             # buscamos el más grande
     ordenada.append(mayor)           # lo agregamos a la lista ordenada
-    numeros.remove(mayor)            # lo sacamos de la lista original
-
+    numeros.remove(mayor)            # lo sacamos de la lista original el numero mayor por cada iteracion
+    
 print("Lista ordenada:", ordenada)
