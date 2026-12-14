@@ -19,7 +19,6 @@ for i in range(10):
 
 print(f"\nLista original: {numeros}")
 
-
 # --- PASO 2: Ordenar de MAYOR a MENOR ---
 ordenada = []                        # lista vacía donde vamos a guardar los ordenados
 
