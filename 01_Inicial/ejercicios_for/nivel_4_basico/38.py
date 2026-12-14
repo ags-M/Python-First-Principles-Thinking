@@ -9,4 +9,12 @@
 # - múltiplos de ambos por "fizzbuzz"
 # ============================================================
 
-# Tu código va aquí:
+for i in range(1, 31):
+    if i % 3 == 0 and i % 5 == 0:   # 1°: múltiplo de AMBOS (15)
+        print("fizzbuzz")
+    elif i % 3 == 0:                 # 2°: múltiplo de 3
+        print("fizz")
+    elif i % 5 == 0:                 # 3°: múltiplo de 5
+        print("buzz")
+    else:                            # 4°: ningún múltiplo
+        print(i)
