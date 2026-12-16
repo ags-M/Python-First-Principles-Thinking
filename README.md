@@ -28,7 +28,7 @@ Unlike other repositories that only store copied code, every exercise here inclu
 
 ## 📈 Progress
 PYTHON EXERCISE GUIDE - BEGINNER LEVEL
-Modules 1 and 2 · Lessons 1 to 9 · Fundamentals and Data Structures
+Modules· Lessons· Fundamentals and Data Structures
 
 
 No. | Topic                                      | Lesson  | Topics Covered
