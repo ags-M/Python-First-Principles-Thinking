@@ -30,8 +30,8 @@ Unlike other repositories that only store copied code, every exercise here inclu
 - [x] Setup and first steps
 - [x] Variables and basic operators
 - [x] Conditional statements (`if/elif/else`)
-- [🔄] Loops (`while` / `for`) - *Currently working on this!*
-- [ ] Functions and modular code
+- [x] Loops (`while` / `for`) 
+- [🔄] Functions and modular code - *Currently working on this!*
 - [ ] Data analysis libraries (Pandas, NumPy)
 
 ### 🤝 Let's Connect
@@ -103,8 +103,8 @@ A diferencia de otros repositorios que solo almacenan código copiado, aquí cad
 - [x] Configuración y primeros pasos
 - [x] Variables y operadores básicos
 - [x] Condicionales (`if/elif/else`)
-- [🔄] Bucles (`while` / `for`) - *¡Trabajando en esto ahora!*
-- [ ] Funciones y código modular
+- [x] Bucles (`while` / `for`) 
+- [🔄] Funciones y código modular - *¡Trabajando en esto ahora!*
 - [ ] Librerías de análisis de datos (Pandas, NumPy)
 
 ## 🤝 Conectemos
