@@ -111,12 +111,28 @@ A diferencia de otros repositorios que solo almacenan código copiado, aquí cad
 - *(Se agregarán más carpetas a medida que avance en el curso)*
 
 ## 📈 Progreso
-- [x] Configuración y primeros pasos
-- [x] Variables y operadores básicos
-- [x] Condicionales (`if/elif/else`)
-- [x] Bucles (`while` / `for`) 
-- [🔄] Funciones y código modular - *¡Trabajando en esto ahora!*
-- [ ] Librerías de análisis de datos (Pandas, NumPy)
+================================================================================
+** GUÍA DE EJERCITACIÓN EN PYTHON - NIVEL INICIAL
+Módulos 1 y 2 · Lecciones 1 a 9 · Fundamentos y estructuras de datos
+================================================================================
+
+N° | Modalidad                                    | Lección | Qué se trabaja
+---|----------------------------------------------|---------|--------------------------------------------------
+01 | Sintaxis básica y primer programa            | 1, 2    | Instalación, REPL, "Hola mundo", script vs intérprete
+02 | Variables, tipos de datos y entrada/salida   | 2       | int, float, str, bool; print(), input(), conversión
+03 | Operadores aritméticos, comparación, lógicos | 3       | +, -, *, /, //, %, **; ==, !=, <, >; and, or, not
+04 | Condicionales: if/elif/else                  | 4       | Decisiones simples, encadenadas, anidadas, lógicos
+05 | Bucles: while y for                          | 5       | Repetición, range(), break, continue, acumuladores
+06 | Listas y operaciones sobre listas            | 6       | Indexado, slicing, append, remove, sort, recorrido
+07 | Tuplas y strings avanzados                   | 7       | Tuplas inmutables, split, join, replace, f-strings
+08 | Diccionarios                                 | 8       | Pares clave-valor, keys/values/items, iteración
+09 | Sets y comprensiones                         | 9       | Conjuntos, union, intersección, list/dict comprehensions
+10 | Katas y micro-ejercicios                     | 1-9     | Problemas cortos: conversión, validación, secuencias
+11 | Depuración (debugging) básica                | 1-9     | Errores, tracebacks, print() para inspeccionar
+
+OBJETIVO NIVEL INICIAL:
+Ganar fluidez sintáctica y poder escribir programas cortos de principio a fin
+sin tener que mirar constantemente la documentación.
 
 ## 🤝 Conectemos
 Estoy abierto a comentarios, sugerencias y a conectar con otras personas interesadas en la intersección entre 
