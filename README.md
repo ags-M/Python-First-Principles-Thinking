@@ -27,12 +27,24 @@ Unlike other repositories that only store copied code, every exercise here inclu
 - *(More folders will be added as I progress through the "Zero to Expert" course)*
 
 ## 📈 Progress
-- [x] Setup and first steps
-- [x] Variables and basic operators
-- [x] Conditional statements (`if/elif/else`)
-- [x] Loops (`while` / `for`) 
-- [🔄] Functions and modular code - *Currently working on this!*
-- [ ] Data analysis libraries (Pandas, NumPy)
+================================================================================
+** PYTHON EXERCISE GUIDE - BEGINNER LEVEL
+Modules 1 and 2 · Lessons 1 to 9 · Fundamentals and Data Structures
+================================================================================
+
+No. | Topic                                      | Lesson  | Topics Covered
+----|--------------------------------------------|---------|--------------------------------------------------
+01  | Basic syntax and first program             | 1, 2    | Installation, REPL, "Hello World", script vs interpreter
+02  | Variables, data types, and I/O             | 2       | int, float, str, bool; print(), input(), type conversion
+03  | Arithmetic, comparison, and logical ops    | 3       | +, -, *, /, //, %, **; ==, !=, <, >; and, or, not
+04  | Conditionals: if/elif/else                 | 4       | Simple, chained, and nested decisions, logical operators
+05  | Loops: while and for                       | 5       | Repetition, range(), break, continue, accumulators
+06  | Lists and list operations                  | 6       | Indexing, slicing, append, remove, sort, iteration
+07  | Tuples and advanced strings                | 7       | Immutable tuples, split, join, replace, f-strings
+08  | Dictionaries                               | 8       | Key-value pairs, keys/values/items, iteration
+09  | Sets and comprehensions                    | 9       | Sets, union, intersection, list/dict comprehensions
+10  | Katas and micro-exercises                  | 1-9     | Short problems: conversion, validation, sequences
+11  | Basic debugging                            | 1-9     | Errors, tracebacks, using print() for inspection
 
 ### 🤝 Let's Connect
 <small>I'm open to feedback, suggestions, and connecting with others interested in the intersection of medicine, 
@@ -41,10 +53,10 @@ psychology, and technology.</small>
 >“The best way to predict the future is to create it.” – Keep coding, keep learning.<
 <br>
 <br>
-----------------------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------
 
 # 🐍 Python Exercise Guide: From Zero to Expert  
-----------------------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------
 ## 🇺🇸 English
 
 Welcome! This repository documents my progress and practice in Python, following a structured methodology of **20 lessons** 
