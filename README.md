@@ -77,7 +77,8 @@ This repository is more than just code storage. It follows a system of **31 exer
 
 > *"Practice is what solidifies knowledge. A single pass is not enough."*
 > 
-----------------------------------------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------------------
+
 # 🐍 Python de Cero a Experto | 🐍 Python, Pensando en Primeros Principios
 
 <img src="https://flagcdn.com/w80/ar.png" alt="Bandera de Argentina" width="80">
@@ -113,7 +114,7 @@ A diferencia de otros repositorios que solo almacenan código copiado, aquí cad
 ## 📈 Progreso
 ================================================================================
 ** GUÍA DE EJERCITACIÓN EN PYTHON - NIVEL INICIAL
-Módulos 1 y 2 · Lecciones 1 a 9 · Fundamentos y estructuras de datos
+Módulos· Lecciones 1 a 9 · Fundamentos y estructuras de datos
 ================================================================================
 
 N° | Modalidad                                    | Lección | Qué se trabaja
