@@ -112,10 +112,10 @@ A diferencia de otros repositorios que solo almacenan código copiado, aquí cad
 - *(Se agregarán más carpetas a medida que avance en el curso)*
 
 ## 📈 Progreso
-================================================================================
-** GUÍA DE EJERCITACIÓN EN PYTHON - NIVEL INICIAL
+
+GUÍA DE EJERCITACIÓN EN PYTHON - NIVEL INICIAL
 Módulos· Lecciones 1 a 9 · Fundamentos y estructuras de datos
-================================================================================
+
 
 N° | Modalidad                                    | Lección | Qué se trabaja
 ---|----------------------------------------------|---------|--------------------------------------------------
