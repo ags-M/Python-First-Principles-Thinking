@@ -27,10 +27,9 @@ Unlike other repositories that only store copied code, every exercise here inclu
 - *(More folders will be added as I progress through the "Zero to Expert" course)*
 
 ## 📈 Progress
-===============================================================
- PYTHON EXERCISE GUIDE - BEGINNER LEVEL
+PYTHON EXERCISE GUIDE - BEGINNER LEVEL
 Modules 1 and 2 · Lessons 1 to 9 · Fundamentals and Data Structures
-===============================================================
+
 
 No. | Topic                                      | Lesson  | Topics Covered
 ----|--------------------------------------------|---------|--------------------------------------------------
