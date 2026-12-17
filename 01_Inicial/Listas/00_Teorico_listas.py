@@ -1,3 +1,19 @@
+#__________________________________________________________
+
+#!🔢 Indexado: acceder a un elemento:
+"""
+Cada elemento tiene un índice que empieza en 0.
+"""
+frutas = ["manzana", "banana", "pera", "uva"]
+
+print(frutas[0])   # "manzana"  (primer elemento)
+print(frutas[2])   # "pera"     (tercer elemento)
+
+# Índices negativos: cuentan desde el final
+print(frutas[-1])  # "uva"      (último elemento)
+print(frutas[-2])  # "pera"     (penúltimo)
+
+#__________________________________________________________
 
 #! 🛠️ Métodos más usados:
 
@@ -28,6 +44,9 @@ lista.reverse()           # invierte el orden actual
 
 # Longitud
 len(lista)                # cantidad de elementos
+
+#_________________________________________________________________
+
 
 #! 🔄 Recorrer una lista con for:
 
