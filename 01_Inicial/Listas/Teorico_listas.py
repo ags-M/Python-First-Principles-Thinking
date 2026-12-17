@@ -1,0 +1,46 @@
+
+#! 🛠️ Métodos más usados:
+
+lista = [10, 20, 30]
+
+# Agregar al final
+lista.append(40)          # [10, 20, 30, 40]
+
+# Insertar en una posición específica
+lista.insert(1, 15)       # [10, 15, 20, 30, 40]
+
+# Eliminar por valor (borra la PRIMERA coincidencia)
+lista.remove(15)          # [10, 20, 30, 40]
+
+# Eliminar por índice y devolver el valor
+x = lista.pop(2)          # x = 30, lista = [10, 20, 40]
+
+# Eliminar el último elemento
+lista.pop()               # lista = [10, 20]
+
+# Ordenar (modifica la lista original)
+lista = [3, 1, 4, 1, 5]
+lista.sort()              # [1, 1, 3, 4, 5]
+lista.sort(reverse=True)  # [5, 4, 3, 1, 1]
+
+# Invertir
+lista.reverse()           # invierte el orden actual
+
+# Longitud
+len(lista)                # cantidad de elementos
+
+#! 🔄 Recorrer una lista con for:
+
+colores = ["rojo", "verde", "azul"]
+
+# Forma 1: recorrer los elementos
+for c in colores:
+    print(c)
+
+# Forma 2: recorrer con índice
+for i in range(len(colores)):
+    print(i, colores[i])
+
+# Forma 3 (la más pythonic): enumerate
+for i, c in enumerate(colores):
+    print(i, c)
