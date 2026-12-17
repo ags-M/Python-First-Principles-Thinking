@@ -26,7 +26,7 @@ print(list(range(len(frutas))))  # [0, 1, 2, 3, 4]
 
 #__________________________________________________________
 
-#!🔪 Slicing: obtener sublistas
+#!🔪 Slicing: obtener sublistas ***rebanadas***
 """
 Sintaxis: lista[inicio:fin:paso]
 inicio: índice donde empieza (incluido).
