@@ -1,5 +1,5 @@
 
-#! Ejercicio 1 — Crear y mostrar
+#! Crear y mostrar
 """
 Creá una lista llamada temperaturas con los valores: 36.5, 37.0, 36.8, 37.2, 36.9.
 Mostrá:
