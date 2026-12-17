@@ -20,7 +20,6 @@ print(f"La cantidad de temperaturas es de: {cantidad}")
 print("-" * 50)
 #--------------------------------------------
 
-
 #! Modificar
 """
 Partiendo de nombres = ["Ana", "Luis", "Pedro"]:
@@ -29,7 +28,6 @@ Insertá "Juan" en la posición 1.
 Eliminá "Pedro" por valor.
 Mostrá la lista final.
 """
-
 
 nombres = ["Ana", "Luis", "Pedro"]
 nombres.append("Maria") #! agrega al final de la lista
@@ -48,17 +46,24 @@ Obtené los primeros 3 elementos.
 Obtené los últimos 4.
 Obtené los elementos de índice par (0, 2, 4, 6).
 Obtené la lista invertida.
+Obtené la lista desde el 40 en adelante
 """
-
 numeros = [10, 20, 30, 40, 50, 60, 70, 80]
 
+#* Obtené los primeros 3 elementos
+print(numeros[:3:])
 
+#*Obtené los últimos 4.
+print(numeros[:-4:])
 
+#*Obtené los elementos de índice par (0, 2, 4, 6).
+print(numeros[::2])
 
+#*Obtené la lista invertida.
+print(numeros[::-1])
 
-
-
-
+#*Obtené la lista desde el indice 3 en adelante
+print(numeros[3:])
 
 #--------------------------------------------
 print("-" * 50)
