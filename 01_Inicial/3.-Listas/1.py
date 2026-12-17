@@ -19,3 +19,47 @@ print(f"La cantidad de temperaturas es de: {cantidad}")
 #--------------------------------------------
 print("-" * 50)
 #--------------------------------------------
+
+
+#! Modificar
+"""
+Partiendo de nombres = ["Ana", "Luis", "Pedro"]:
+Agregá "María" al final.
+Insertá "Juan" en la posición 1. 
+Eliminá "Pedro" por valor.
+Mostrá la lista final.
+"""
+
+
+nombres = ["Ana", "Luis", "Pedro"]
+nombres.append("Maria") #! agrega al final de la lista
+nombres.insert(1, "Juan") #* Insertar en una posición específica, no olvidar 0 1 2 3 ...posicion 1 !!!
+nombres.remove("Pedro") #? elimina por valor conocido, es decir elemento de la lista conocido
+print(f"La lista de nombres ahora es: {nombres}")
+
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
+
+#!Slicing -fetear-cortar-
+"""
+Dada numeros = [10, 20, 30, 40, 50, 60, 70, 80]:
+Obtené los primeros 3 elementos.
+Obtené los últimos 4.
+Obtené los elementos de índice par (0, 2, 4, 6).
+Obtené la lista invertida.
+"""
+
+numeros = [10, 20, 30, 40, 50, 60, 70, 80]
+
+
+
+
+
+
+
+
+
+#--------------------------------------------
+print("-" * 50)
+#--------------------------------------------
