@@ -63,3 +63,23 @@ for i in range(len(colores)):
 # Forma 3 (la más pythonic): enumerate
 for i, c in enumerate(colores):
     print(i, c)
+
+
+"""
+A continuación se realizarán:
+
+============================================================
+  EJERCICIOS DE LISTAS — COMPLETO (65 ejercicios)
+  
+  Estructura:
+
+    - 5 ejercicios de indexado (acceso a elementos)
+    - 5 ejercicios de slicing (sublistas)
+    - 5 ejercicios por cada método: append, insert, remove,
+      pop, sort, reverse, len, sorted = 40 ejercicios
+    - 15 ejercicios de recorrido con for
+
+    - TOTAL: 65 ejercicios
+  
+============================================================
+"""
