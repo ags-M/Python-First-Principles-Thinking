@@ -15,6 +15,23 @@ print(frutas[-2])  # "pera"     (penúltimo)
 
 #__________________________________________________________
 
+#!🔪 Slicing: obtener sublistas
+"""
+Sintaxis: lista[inicio:fin:paso]
+inicio: índice donde empieza (incluido).
+fin: índice donde termina (NO incluido).
+paso: salto entre elementos (opcional, por defecto 1). 
+"""
+numeros = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+
+print(numeros[2:6])     # [2, 3, 4, 5]#*Posiciones: Empieza en el índice 2 y termina antes del índice 6.
+print(numeros[:4])      # [0, 1, 2, 3]  (desde el inicio, hasta el 4 exclusive)
+print(numeros[5:])      # [5, 6, 7, 8, 9]  (incia desde 5 (inclusive) hasta el final)
+print(numeros[::2])     # [0, 2, 4, 6, 8]  (salta cada 2)
+print(numeros[::-1])    # [9, 8, 7, ..., 0]  (invertida = inicia de atras para adelante)
+
+#___________________________________________________________
+
 #! 🛠️ Métodos más usados:
 
 lista = [10, 20, 30]
@@ -69,17 +86,15 @@ for i, c in enumerate(colores):
 A continuación se realizarán:
 
 ============================================================
-  EJERCICIOS DE LISTAS — COMPLETO (65 ejercicios)
+  EJERCICIOS DE LISTAS — COMPLETO 
   
   Estructura:
 
-    - 5 ejercicios de indexado (acceso a elementos)
-    - 5 ejercicios de slicing (sublistas)
-    - 5 ejercicios por cada método: append, insert, remove,
+    - ejercicios de indexado (acceso a elementos)
+    - ejercicios de slicing (sublistas)
+    - ejercicios por cada método: append, insert, remove,
       pop, sort, reverse, len, sorted = 40 ejercicios
-    - 15 ejercicios de recorrido con for
-
-    - TOTAL: 65 ejercicios
+    - ejercicios de recorrido con for
   
 ============================================================
 """
