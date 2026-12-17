@@ -14,10 +14,16 @@ print(frutas[-1])  # "uva"      (último elemento)
 print(frutas[-2])  # "pera"     (penúltimo)
 """
 Cómo saber la cantidad de indices disponibles:
+modo 1: 
 """
 frutas = ["manzana", "banana", "pera", "uva"] #! 0: manzana, 1: banana, 2: pera y 3: uva
 ultimo_indice = len(frutas) - 1
 print(f"La cantidad de elemenos indexados va del 0 al: {ultimo_indice}")
+"""
+modo 2:
+"""
+print(list(range(len(frutas))))  # [0, 1, 2, 3, 4]
+
 #__________________________________________________________
 
 #!🔪 Slicing: obtener sublistas
