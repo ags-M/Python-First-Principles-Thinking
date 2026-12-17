@@ -30,6 +30,23 @@ print(numeros[5:])      # [5, 6, 7, 8, 9]  (incia desde 5 (inclusive) hasta el f
 print(numeros[::2])     # [0, 2, 4, 6, 8]  (salta cada 2)
 print(numeros[::-1])    # [9, 8, 7, ..., 0]  (invertida = inicia de atras para adelante)
 
+"""
+Ejercicio para diferenciar: Buscar VALOR vs ÍNDICE:
+
+obtener todas las temperaturas desde 37.2 en adelante:
+"""
+temperaturas = [36.5, 37.0, 36.8, 37.2, 36.9, 37.5, 36.7]
+"""
+Paso 1: Encontrá el índice del valor 37.2 (usá .index())
+"""
+indice_37_2 = temperaturas.index(37.2)
+print(f"El valor 37.2 está en el índice: {indice_37_2}")#! respuesta es el indice 3
+"""
+Paso 2: Usá ese índice para hacer el slice
+"""
+desde_37_2 = temperaturas[indice_37_2:] #! toma desde 37.2 que es el indice 3 en adelante hasta el final
+print(f"Temperaturas desde 37.2: {desde_37_2}")
+
 #___________________________________________________________
 
 #! 🛠️ Métodos más usados:
