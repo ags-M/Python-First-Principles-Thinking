@@ -46,6 +46,7 @@ Paso 2: Usá ese índice para hacer el slice
 """
 desde_37_2 = temperaturas[indice_37_2:] #! toma desde 37.2 que es el indice 3 en adelante hasta el final
 print(f"Temperaturas desde 37.2: {desde_37_2}")
+#* Regla: Los slices SIEMPRE usan posiciones (índices enteros), nunca valores contenidos en la lista.
 
 #___________________________________________________________
 
