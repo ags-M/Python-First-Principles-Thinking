@@ -139,6 +139,9 @@ tupla = ('d', 'e', 'f')
 letras.extend(tupla)
 print(f"La lista final es: {letras}")
 
+#! 💡 Concepto clave:
+#! extend() acepta cualquier iterable (listas, tuplas, rangos, strings, etc.) 
+#! y agrega sus elementos individualmente al final de la lista.
 #--------------------------------------------
 print("-" * 30)
 #-------------------------------------------- 
