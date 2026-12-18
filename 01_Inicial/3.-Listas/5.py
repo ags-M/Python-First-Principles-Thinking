@@ -74,7 +74,7 @@ print("-" * 30)
 """
 letras = ['a', 'c', 'e']
 letras.insert(1,'b')
-letras.insert(2, 'd')
+letras.insert(3, 'd')
 print(f"Mostrá la lista: {letras}")
 
 #--------------------------------------------
