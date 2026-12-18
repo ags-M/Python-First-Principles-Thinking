@@ -109,21 +109,27 @@ for i in range(len(colores)):
 # Forma 3 (la más pythonic): enumerate
 for i, c in enumerate(colores):
     print(i, c)
+#_________________________________________________________________
+
+#! 🛠️ Utilizar extend() diferencia con append()
+
+lista1 = [1, 2, 3]
+lista2 = [4, 5, 6]
+
+#* append() agrega el objeto completo como UN solo elemento (crea una lista anidada)
+lista1.append(lista2)  
+print(lista1)  # Resultado: [1, 2, 3, [4, 5, 6]]
+
+#? extend() toma los elementos de lista2 y los agrega INDIVIDUALMENTE al final
+lista1 = [1, 2, 3] # Resetamos la lista
+lista1.extend(lista2)  
+print(lista1)  # Resultado: [1, 2, 3, 4, 5, 6]
 
 
 """
-A continuación se realizarán:
 
+A continuación se realizarán a partir del 2.py :
 ============================================================
   EJERCICIOS DE LISTAS — COMPLETO 
-  
-  Estructura:
-
-    - ejercicios de indexado (acceso a elementos)
-    - ejercicios de slicing (sublistas)
-    - ejercicios por cada método: append, insert, remove,
-      pop, sort, reverse, len, sorted = 40 ejercicios
-    - ejercicios de recorrido con for
-  
 ============================================================
 """
