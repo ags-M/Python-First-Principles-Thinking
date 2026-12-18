@@ -40,7 +40,7 @@ print("-" * 30)
 """
 nums = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
 print(f"Los elementos de indice par son: {nums[::2]}")
-print(f"Los elementos de indice impar son: {nums[::3]}")
+print(f"Los elementos de indice impar son: {nums[1::2]}")
 print(f"La lista completa invertida es: {nums[::-1]}")
 
 #--------------------------------------------
@@ -72,6 +72,7 @@ print("-" * 30)
 palabras = ['hola', 'mundo', 'desde', 'python', 'con', 'listas']
 print(f"Las primeras 2 palabras son: {palabras[:2:]}")
 print(f"Las palabras desde 'desde' hasta el final, son : {palabras[2::]}")
+print(f"La lista invertida, es: {palabras[::-1]}") 
 
 
 #--------------------------------------------
