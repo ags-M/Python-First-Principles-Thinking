@@ -125,11 +125,53 @@ lista1 = [1, 2, 3] # Resetamos la lista
 lista1.extend(lista2)  
 print(lista1)  # Resultado: [1, 2, 3, 4, 5, 6]
 
+#! 📚 Teoría: sorted() — Ordenar sin modificar la original
+#* Entender qué hace sorted(), en qué se diferencia de .sort() y cuándo conviene usar cada uno.
+numeros = [5, 2, 8, 1, 9]
 
+# sorted() crea una lista NUEVA
+ordenados = sorted(numeros)
+
+print(ordenados)  # [1, 2, 5, 8, 9]   ← lista nueva
+print(numeros)    # [5, 2, 8, 1, 9]   ← original INTACTA
+
++------------------------+---------------------------------------+-----------------+
+| Característica         | sorted(x)                             | x.sort()        |
++------------------------+---------------------------------------+-----------------+
+| Tipo                   | Función                               | Método de lista |
+| ¿Modifica el original? | ❌ No                                 | ✅ Sí           |
+| ¿Qué devuelve?         | Lista nueva                           | None            |
+| ¿Funciona con tuplas?  | ✅ Sí                                 | ❌ No           |
+| ¿Funciona con strings? | ✅ Sí (devuelve lista de caracteres)  | ❌ No           |
++------------------------+---------------------------------------+-----------------+
+
+#*💡 La regla práctica
+
+#! Si usás .sort(), NO lo asignes a una variable. Solo ejecutalo:
+numeros.sort()
+print(numeros)  # Acá ves la lista ordenada
+
+#! Si querés guardar el resultado en una variable, usá sorted():
+ordenados = sorted(numeros)
+print(ordenados)  # Acá ves la lista nueva ordenada
+
+
+#! 📊 Resumen
++----------------------------------------+-----------------+------------------------------------------+
+| Operación                              | ¿Qué devuelve?  | ¿Qué pasa con la lista?                  |
++----------------------------------------+-----------------+------------------------------------------+
+| resultado = numeros.sort()             | None            | Se ordena (efecto interno)               |
+| print(numeros.sort())                  | None            | Se ordena, pero imprimís None            |
+| numeros.sort(); print(numeros)         | No capturás nada| Se ordena e imprimís la lista            |
++----------------------------------------+-----------------+------------------------------------------+
+
+#! 🔑 La diferencia entre "efecto" y "valor devuelto"
 """
+Cuando ejecutás numeros.sort(), pasan dos cosas separadas:
 
-A continuación se realizarán a partir del 2.py :
-============================================================
-  EJERCICIOS DE LISTAS — COMPLETO 
-============================================================
+EFECTO: La lista numeros se ordena (cambia internamente).
+VALOR DEVUELTO: El método devuelve None (no devuelve la lista ordenada).
+
+La variable captura solo el valor devuelto, no el efecto.
+
 """
