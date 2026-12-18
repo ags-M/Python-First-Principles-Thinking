@@ -134,7 +134,7 @@ ordenados = sorted(numeros)
 
 print(ordenados)  # [1, 2, 5, 8, 9]   ← lista nueva
 print(numeros)    # [5, 2, 8, 1, 9]   ← original INTACTA
-
+"""
 +------------------------+---------------------------------------+-----------------+
 | Característica         | sorted(x)                             | x.sort()        |
 +------------------------+---------------------------------------+-----------------+
@@ -144,7 +144,7 @@ print(numeros)    # [5, 2, 8, 1, 9]   ← original INTACTA
 | ¿Funciona con tuplas?  | ✅ Sí                                 | ❌ No           |
 | ¿Funciona con strings? | ✅ Sí (devuelve lista de caracteres)  | ❌ No           |
 +------------------------+---------------------------------------+-----------------+
-
+"""
 #*💡 La regla práctica
 
 #! Si usás .sort(), NO lo asignes a una variable. Solo ejecutalo:
@@ -155,7 +155,7 @@ print(numeros)  # Acá ves la lista ordenada
 ordenados = sorted(numeros)
 print(ordenados)  # Acá ves la lista nueva ordenada
 
-
+"""
 #! 📊 Resumen
 +----------------------------------------+-----------------+------------------------------------------+
 | Operación                              | ¿Qué devuelve?  | ¿Qué pasa con la lista?                  |
@@ -165,6 +165,7 @@ print(ordenados)  # Acá ves la lista nueva ordenada
 | numeros.sort(); print(numeros)         | No capturás nada| Se ordena e imprimís la lista            |
 +----------------------------------------+-----------------+------------------------------------------+
 
+"""
 #! 🔑 La diferencia entre "efecto" y "valor devuelto"
 """
 Cuando ejecutás numeros.sort(), pasan dos cosas separadas:
