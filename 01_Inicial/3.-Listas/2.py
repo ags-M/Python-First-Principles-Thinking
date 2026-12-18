@@ -56,11 +56,10 @@ print("-" * 30)
 """
 nums = [10, 20, 30, 40, 50, 60, 70]
 
-cant_medio = 0
+
 print(f"El primer elemento de la lista es:'{nums[0]}'")
-cant_medio = len(nums) // 2
-print(f"La longuitud de la lista dividida en forma entera es de : {cant_medio} elementos")
-print(f"El elemento del medio es: {nums[3]}")
+indice_medio = len(nums) // 2
+print(f"El indice del medio es: {indice_medio} siendo el elemento: {nums[indice_medio]}")
 print(f"El ultimo elemento de la lista es: {nums[-1]}")
 
 
