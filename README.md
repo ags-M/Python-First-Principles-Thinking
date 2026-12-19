@@ -18,7 +18,6 @@ con Inteligencia Artificial, es decir con Agentes, dentro de [OpenCode.](https:/
 
 ____________________________________________________________________________________________________________________
 # 🐍 Guía de Ejercitación en Python: De Cero a Experto
-## 🇪🇸 Español
 
 ¡Bienvenido! Este repositorio documenta mi progreso y práctica en Python, siguiendo una metodología 
 estructurada en **20 lecciones** y **3 niveles de complejidad**, alineada al curso «De cero a experto».
@@ -133,23 +132,6 @@ N°  | Modalidad                                    | Nivel      | Lección
 29  | Optimización y complejidad algorítmica       | AVANZADO   | 16-20
 30  | Desafíos tipo olimpiadas/competitive         | AVANZADO   | 16-20
 31  | Bases de datos con SQLite                    | AVANZADO   | 17, 20
-
-================================================================================
-RECOMENDACIONES DE PRÁCTICA
-================================================================================
-
-CANTIDAD Y RITMO SUGERIDO:
-- INICIAL: 3-5 ejercicios cortos por sesión, 2-3 modalidades distintas
-- INTERMEDIO: 2-3 ejercicios más largos + 1 mini-proyecto semanal
-- AVANZADO: 1 ejercicio nuevo + trabajo sostenido en proyecto integrador
-
-ROTACIÓN ENTRE MODALIDADES:
-sintaxis → estructura de datos → algoritmo → mini-proyecto
-Las katas funcionan como entrada en calor: 10-15 minutos al principio
-
-CUÁNDO SUBIR DE NIVEL:
-- Si necesitás mirar el ejemplo para acordarte la sintaxis → NO subas
-- Si resolvés de forma autónoma y solo consultás docs para detalles → ESTÁS LISTO
 
 ================================================================================
 
