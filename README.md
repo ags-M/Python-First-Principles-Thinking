@@ -12,74 +12,21 @@ Actualmente estoy ampliando mis habilidades aprendiendo Python para aplicar aná
 modelos cognitivos en el campo de la salud. Ademas estoy abordando conjuntamente el desarrollo de programación 
 con Inteligencia Artificial, es decir con Agentes, dentro de [OpenCode.](https://opencode.ai/es)
 
-## 🚀 Qué estoy aprendiendo
-- **Fundamentos**: Variables, tipos de datos, operadores y flujo de control (`if/else`).
-- **Bucles**: Ciclos `while` y `for`, construyendo el pensamiento lógico paso a paso.
-- **Estructuras de datos**: Listas, tuplas, diccionarios y conjuntos.
-- **Objetivo**: Procesar y analizar datos de salud de manera eficiente, ética y con contexto clínico.
-  
- "No se trata solo de escribir código, se trata de descomponer los problemas hasta sus verdades fundamentales y construir la solución desde ahí."
-Este repositorio documenta mi viaje aprendiendo Python desde cero hasta nivel experto. 
-A diferencia de otros repositorios que solo almacenan código copiado, aquí cada ejercicio incluye:
-- ✅ **Traceo manual en papel**: Entendiendo el estado de la memoria en cada iteración.
-- ✅ **Depuración (debugging)**: Análisis y corrección de mis propios errores como parte del aprendizaje.
-- ✅ **El "porqué" antes que el "cómo"**: Explicaciones de la lógica subyacente, no solo de la sintaxis.
-  
  **Metodología:** First Principles Thinking (Pensamiento de Primeros Principios) aplicado al desarrollo de software.
   
-## 📂 Estructura del repositorio
-- `ejercicios_While/`: Ejercicios prácticos enfocados en la lógica de bucles, acumuladores y resolución de problemas.
-- *(Se agregarán más carpetas a medida que avance en el curso)*
-
-## 📈 Progreso
-
-GUÍA DE EJERCITACIÓN EN PYTHON - NIVEL INICIAL
-Módulos· Lecciones 1 a 9 · Fundamentos y estructuras de datos
-
-
-N° | Modalidad                                    | Lección | Qué se trabaja
----|----------------------------------------------|---------|--------------------------------------------------
-01 | Sintaxis básica y primer programa            | 1, 2    | Instalación, REPL, "Hola mundo", script vs intérprete
-02 | Variables, tipos de datos y entrada/salida   | 2       | int, float, str, bool; print(), input(), conversión
-03 | Operadores aritméticos, comparación, lógicos | 3       | +, -, *, /, //, %, **; ==, !=, <, >; and, or, not
-04 | Condicionales: if/elif/else                  | 4       | Decisiones simples, encadenadas, anidadas, lógicos
-05 | Bucles: while y for                          | 5       | Repetición, range(), break, continue, acumuladores
-06 | Listas y operaciones sobre listas            | 6       | Indexado, slicing, append, remove, sort, recorrido
-07 | Tuplas y strings avanzados                   | 7       | Tuplas inmutables, split, join, replace, f-strings
-08 | Diccionarios                                 | 8       | Pares clave-valor, keys/values/items, iteración
-09 | Sets y comprensiones                         | 9       | Conjuntos, union, intersección, list/dict comprehensions
-10 | Katas y micro-ejercicios                     | 1-9     | Problemas cortos: conversión, validación, secuencias
-11 | Depuración (debugging) básica                | 1-9     | Errores, tracebacks, print() para inspeccionar
-
-OBJETIVO NIVEL INICIAL:
-Ganar fluidez sintáctica y poder escribir programas cortos de principio a fin
-sin tener que mirar constantemente la documentación.
-
-## 🤝 Conectemos
-Estoy abierto a comentarios, sugerencias y a conectar con otras personas interesadas en la intersección entre 
-medicina, psicología y tecnología.
-
 *“La mejor forma de predecir el futuro es crearlo.” – Seguir programando, seguir aprendiendo.*
 
-_______________________________________________________________________________________________________________________________
+____________________________________________________________________________________________________________________
 # 🐍 Guía de Ejercitación en Python: De Cero a Experto
 ## 🇪🇸 Español
 
-¡Bienvenido! Este repositorio documenta mi progreso y práctica en Python, siguiendo una metodología estructurada en **20 lecciones** y **3 niveles de complejidad**, alineada al curso «De cero a experto».
+¡Bienvenido! Este repositorio documenta mi progreso y práctica en Python, siguiendo una metodología 
+estructurada en **20 lecciones** y **3 niveles de complejidad**, alineada al curso «De cero a experto».
 
 ### 📚 Estructura del Aprendizaje
 - 🟢 **Nivel Inicial (Lecciones 1-9)**: Fundamentos, sintaxis, estructuras de control y colecciones (listas, tuplas, diccionarios, sets).
 - 🔵 **Nivel Intermedio (Lecciones 10-15)**: Funciones, programación funcional, módulos, POO (clases, herencia, polimorfismo) y mini-proyectos.
 - 🔴 **Nivel Avanzado (Lecciones 16-20)**: Manejo de errores, archivos, decoradores, asincronía, tests con `pytest` y proyectos integradores.
-
-### 🎯 Metodología de Práctica
-Este repositorio no solo almacena código. Sigue un sistema de **31 modalidades de ejercitación** (katas, debugging, code review, proyectos integradores, etc.), diseñadas para combinar teoría y práctica de forma eficiente.
-
-### 🚀 Cómo usar este repositorio
-1. Explora las carpetas por nivel para ver los ejercicios resueltos.
-2. Cada script incluye comentarios sobre el concepto específico que pone a prueba.
-3. Descarga o consulta la [`Guía de Ejercitación en Python (PDF)`](Guia_Ejercitacion_Python.pdf) para ver el detalle completo de las modalidades, objetivos y la tabla de progreso.
-4. ¡Siéntete libre de sugerir mejoras mediante *Issues* o *Pull Requests*!
 
 > *"La práctica es lo que fija el conocimiento. Una sola pasada no alcanza."*
 ================================================================================
