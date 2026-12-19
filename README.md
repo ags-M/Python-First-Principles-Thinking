@@ -140,6 +140,9 @@ N°  | Modalidad                                    | Nivel      | Lección
 29  | Optimización y complejidad algorítmica       | AVANZADO   | 16-20
 30  | Desafíos tipo olimpiadas/competitive         | AVANZADO   | 16-20
 31  | Bases de datos con SQLite                    | AVANZADO   | 17, 20
+__________________________________________________________________________________________________________________
+
+
 
 - Utilizo LINUX-GNU como Sistema Operativo.  <img width="50" height="50" alt="linux" src="https://github.com/user-attachments/assets/a9b2c341-1016-499b-9f57-fc7b1f506648" /> <img width="50" height="40" alt="The_GNU_logo" src="https://github.com/user-attachments/assets/2ee57c70-6525-43a8-afde-55c53e3ead76" /> <img width="199" height="115" alt="registro linux" src="https://github.com/user-attachments/assets/ee5e0d8a-7d8e-45a1-850f-6e2fbeef21c8" />
 
