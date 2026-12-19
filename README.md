@@ -29,10 +29,10 @@ estructurada en **20 lecciones** y **3 niveles de complejidad**, alineada al cur
 
 > *"La práctica es lo que fija el conocimiento. Una sola pasada no alcanza."*
 
-===================================================================
+
 ** GUÍA DE EJERCITACIÓN EN PYTHON - NIVEL INICIAL
 Módulos 1 y 2 · Lecciones 1 a 9 · Fundamentos y estructuras de datos
-===================================================================
+
 
 N° | Modalidad                                    | Lección | Qué se trabaja
 ---|----------------------------------------------|---------|--------------------------------------------------
@@ -52,10 +52,10 @@ OBJETIVO NIVEL INICIAL:
 Ganar fluidez sintáctica y poder escribir programas cortos de principio a fin
 sin tener que mirar constantemente la documentación.
 
-====================================================================
+
 ** GUÍA DE EJERCITACIÓN EN PYTHON - NIVEL INTERMEDIO
 Módulos 3 y 4 · Lecciones 10 a 15 · Funciones, modularidad y POO
-====================================================================
+
 
 N° | Modalidad                                    | Lección | Qué se trabaja
 ---|----------------------------------------------|---------|--------------------------------------------------
@@ -74,10 +74,9 @@ OBJETIVO NIVEL INTERMEDIO:
 Dejar de escribir scripts largos y empezar a pensar como programador.
 Descomponer problemas en funciones y modelar entidades en objetos.
 
-================================================================================
 ** GUÍA DE EJERCITACIÓN EN PYTHON - NIVEL AVANZADO
 Módulo 5 · Lecciones 16 a 20 · Temas avanzados y proyecto final
-================================================================================
+
 
 N° | Modalidad                                    | Lección | Qué se trabaja
 ---|----------------------------------------------|---------|--------------------------------------------------
@@ -96,9 +95,9 @@ OBJETIVO NIVEL AVANZADO:
 Convertirte en pythonista de verdad: código que escriben los profesionales.
 Manejar errores, archivos, decoradores, tests y buenas prácticas.
 
-================================================================================
+
 TABLA RESUMEN GENERAL - VISIÓN GLOBAL DE LAS 31 MODALIDADES
-================================================================================
+
 
 N°  | Modalidad                                    | Nivel      | Lección
 ----|----------------------------------------------|------------|--------
@@ -134,7 +133,7 @@ N°  | Modalidad                                    | Nivel      | Lección
 30  | Desafíos tipo olimpiadas/competitive         | AVANZADO   | 16-20
 31  | Bases de datos con SQLite                    | AVANZADO   | 17, 20
 
-================================================================================
+
 
 
 
