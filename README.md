@@ -1,4 +1,5 @@
-# | 🐍 Python, First Principles Thinking 🐍 Python, Pensando en Primeros Principios
+# 🐍 Python, First Principles Thinking 
+# 🐍 Python, Pensando en Primeros Principios
 
 <img src="https://flagcdn.com/w80/ar.png" alt="Bandera de Argentina" width="80">
 
