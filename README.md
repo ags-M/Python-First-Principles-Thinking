@@ -17,6 +17,7 @@ con Inteligencia Artificial, es decir con Agentes, dentro de [OpenCode.](https:/
 *“La mejor forma de predecir el futuro es crearlo.” – Seguir programando, seguir aprendiendo.*
 
 ____________________________________________________________________________________________________________________
+
 # 🐍 Guía de Ejercitación en Python: De Cero a Experto
 
 ¡Bienvenido! Este repositorio documenta mi progreso y práctica en Python, siguiendo una metodología 
@@ -28,6 +29,8 @@ estructurada en **20 lecciones** y **3 niveles de complejidad**, alineada al cur
 - 🔴 **Nivel Avanzado (Lecciones 16-20)**: Manejo de errores, archivos, decoradores, asincronía, tests con `pytest` y proyectos integradores.
 
 > *"La práctica es lo que fija el conocimiento. Una sola pasada no alcanza."*
+> 
+__________________________________________________________________________________________________________________
 
 
 ** GUÍA DE EJERCITACIÓN EN PYTHON - NIVEL INICIAL
@@ -52,6 +55,7 @@ OBJETIVO NIVEL INICIAL:
 Ganar fluidez sintáctica y poder escribir programas cortos de principio a fin
 sin tener que mirar constantemente la documentación.
 
+_________________________________________________________________________________________________________________
 
 ** GUÍA DE EJERCITACIÓN EN PYTHON - NIVEL INTERMEDIO
 Módulos 3 y 4 · Lecciones 10 a 15 · Funciones, modularidad y POO
@@ -74,6 +78,9 @@ OBJETIVO NIVEL INTERMEDIO:
 Dejar de escribir scripts largos y empezar a pensar como programador.
 Descomponer problemas en funciones y modelar entidades en objetos.
 
+______________________________________________________________________________________________________________
+
+
 ** GUÍA DE EJERCITACIÓN EN PYTHON - NIVEL AVANZADO
 Módulo 5 · Lecciones 16 a 20 · Temas avanzados y proyecto final
 
@@ -95,6 +102,7 @@ OBJETIVO NIVEL AVANZADO:
 Convertirte en pythonista de verdad: código que escriben los profesionales.
 Manejar errores, archivos, decoradores, tests y buenas prácticas.
 
+________________________________________________________________________________________________________________
 
 TABLA RESUMEN GENERAL - VISIÓN GLOBAL DE LAS 31 MODALIDADES
 
