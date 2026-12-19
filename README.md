@@ -33,7 +33,7 @@ estructurada en **20 lecciones** y **3 niveles de complejidad**, alineada al cur
 __________________________________________________________________________________________________________________
 
 
-** GUÍA DE EJERCITACIÓN EN PYTHON - NIVEL INICIAL
+# GUÍA DE EJERCITACIÓN EN PYTHON - NIVEL INICIAL
 Módulos 1 y 2 · Lecciones 1 a 9 · Fundamentos y estructuras de datos
 
 
@@ -57,7 +57,7 @@ sin tener que mirar constantemente la documentación.
 
 _________________________________________________________________________________________________________________
 
-** GUÍA DE EJERCITACIÓN EN PYTHON - NIVEL INTERMEDIO
+# GUÍA DE EJERCITACIÓN EN PYTHON - NIVEL INTERMEDIO
 Módulos 3 y 4 · Lecciones 10 a 15 · Funciones, modularidad y POO
 
 
@@ -81,7 +81,7 @@ Descomponer problemas en funciones y modelar entidades en objetos.
 ______________________________________________________________________________________________________________
 
 
-** GUÍA DE EJERCITACIÓN EN PYTHON - NIVEL AVANZADO
+# GUÍA DE EJERCITACIÓN EN PYTHON - NIVEL AVANZADO
 Módulo 5 · Lecciones 16 a 20 · Temas avanzados y proyecto final
 
 
@@ -104,7 +104,7 @@ Manejar errores, archivos, decoradores, tests y buenas prácticas.
 
 ________________________________________________________________________________________________________________
 
-TABLA RESUMEN GENERAL - VISIÓN GLOBAL DE LAS 31 MODALIDADES
+# TABLA RESUMEN GENERAL - VISIÓN GLOBAL DE LAS 31 MODALIDADES
 
 
 N°  | Modalidad                                    | Nivel      | Lección
