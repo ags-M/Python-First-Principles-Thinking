@@ -28,10 +28,11 @@ estructurada en **20 lecciones** y **3 niveles de complejidad**, alineada al cur
 - 🔴 **Nivel Avanzado (Lecciones 16-20)**: Manejo de errores, archivos, decoradores, asincronía, tests con `pytest` y proyectos integradores.
 
 > *"La práctica es lo que fija el conocimiento. Una sola pasada no alcanza."*
-================================================================================
+
+===================================================================
 ** GUÍA DE EJERCITACIÓN EN PYTHON - NIVEL INICIAL
 Módulos 1 y 2 · Lecciones 1 a 9 · Fundamentos y estructuras de datos
-================================================================================
+===================================================================
 
 N° | Modalidad                                    | Lección | Qué se trabaja
 ---|----------------------------------------------|---------|--------------------------------------------------
@@ -51,10 +52,10 @@ OBJETIVO NIVEL INICIAL:
 Ganar fluidez sintáctica y poder escribir programas cortos de principio a fin
 sin tener que mirar constantemente la documentación.
 
-================================================================================
+====================================================================
 ** GUÍA DE EJERCITACIÓN EN PYTHON - NIVEL INTERMEDIO
 Módulos 3 y 4 · Lecciones 10 a 15 · Funciones, modularidad y POO
-================================================================================
+====================================================================
 
 N° | Modalidad                                    | Lección | Qué se trabaja
 ---|----------------------------------------------|---------|--------------------------------------------------
